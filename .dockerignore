@@ -1,0 +1,13 @@
+.git
+.venv
+venv
+__pycache__
+*.pyc
+.DS_Store
+.ipynb_checkpoints
+notebooks/
+reports/
+data/raw/
+data/processed/flights_clean.csv
+data/processed/excluded_records.csv
+data/processed/cleaning_log.json
