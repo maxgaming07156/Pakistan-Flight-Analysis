@@ -1,0 +1,451 @@
+origin,destination,airline_code,departures,supported
+Islamabad,Abu Dhabi,EY,881,True
+Islamabad,Abu Dhabi,PA,262,True
+Islamabad,Abu Dhabi,PK,434,True
+Islamabad,Addis Ababa,ET,12,False
+Islamabad,Adrian,6M,1,False
+Islamabad,Al Ahsa,PK,5,False
+Islamabad,Al Ain,PK,113,True
+Islamabad,Al Qassim,PK,60,True
+Islamabad,Amsterdam,ER,1,False
+Islamabad,Baghdad,IA,29,True
+Islamabad,Bahrain,9P,102,True
+Islamabad,Bahrain,GF,313,True
+Islamabad,Bahrain,PK,67,True
+Islamabad,Baku,J2,123,True
+Islamabad,Bangkok,TG,248,True
+Islamabad,Bangui,PK,1,False
+Islamabad,Beijing,CA,114,True
+Islamabad,Beijing,ER,28,True
+Islamabad,Beijing,PK,44,True
+Islamabad,Berlin,QS,1,False
+Islamabad,Bishkek,ER,3,False
+Islamabad,Bishkek,KA,51,True
+Islamabad,Bishkek,PK,4,False
+Islamabad,Brize,E0,2,False
+Islamabad,Brize,E9,1,False
+Islamabad,Brize,G2,2,False
+Islamabad,Brize,XG,2,False
+Islamabad,Chitral,PK,10,False
+Islamabad,Colombo,PK,1,False
+Islamabad,Dammam,9P,1,False
+Islamabad,Dammam,PF,234,True
+Islamabad,Dammam,PK,215,True
+Islamabad,Dammam,XY,1,False
+Islamabad,Doha,PK,185,True
+Islamabad,Doha,QR,881,True
+Islamabad,Dubai,EK,627,True
+Islamabad,Dubai,ER,173,True
+Islamabad,Dubai,FZ,287,True
+Islamabad,Dubai,HM,1,False
+Islamabad,Dubai,PA,819,True
+Islamabad,Dubai,PF,27,True
+Islamabad,Dubai,PK,580,True
+Islamabad,Dubai Al Maktoum,GW,1,False
+Islamabad,Dubai Al Maktoum,PJ,2,False
+Islamabad,Dubai Al Maktoum,QS,5,False
+Islamabad,Dubai Al Maktoum,TK,1,False
+Islamabad,Dushanbe,SZ,17,False
+Islamabad,Erfurt,QS,1,False
+Islamabad,Gilgit,PK,460,True
+Islamabad,Guangzhou,CZ,111,True
+Islamabad,Istanbul,PK,53,True
+Islamabad,Istanbul,TK,539,True
+Islamabad,Jeddah,9P,1,False
+Islamabad,Jeddah,ER,195,True
+Islamabad,Jeddah,PA,354,True
+Islamabad,Jeddah,PF,366,True
+Islamabad,Jeddah,PK,404,True
+Islamabad,Jeddah,SV,942,True
+Islamabad,Kabul,FG,17,False
+Islamabad,Kabul,FZ,3,False
+Islamabad,Kabul,RQ,248,True
+Islamabad,Karachi,9P,1262,True
+Islamabad,Karachi,CA,36,True
+Islamabad,Karachi,ER,352,True
+Islamabad,Karachi,PA,716,True
+Islamabad,Karachi,PF,704,True
+Islamabad,Karachi,PJ,9,False
+Islamabad,Karachi,PK,1153,True
+Islamabad,Kashgar,CZ,55,True
+Islamabad,Kuala Lumpur,OD,1,False
+Islamabad,Kuala Lumpur,PK,127,True
+Islamabad,Kuala Lumpur,QR,1,False
+Islamabad,Kuwait,J9,128,True
+Islamabad,Kuwait,KU,211,True
+Islamabad,Lahore,9P,5,False
+Islamabad,Lahore,ER,17,False
+Islamabad,Lahore,PA,4,False
+Islamabad,Lahore,PF,4,False
+Islamabad,Lahore,PJ,15,False
+Islamabad,Lahore,PK,15,False
+Islamabad,Lahore,QR,1,False
+Islamabad,London,BA,126,True
+Islamabad,London LGW,BA,56,True
+Islamabad,London LGW,P6,1,False
+Islamabad,Macao,TK,1,False
+Islamabad,Manchester,5M,1,False
+Islamabad,Mazar-I-Sharif,RQ,4,False
+Islamabad,Medina,ER,16,False
+Islamabad,Medina,PA,22,True
+Islamabad,Medina,PF,12,False
+Islamabad,Medina,PK,161,True
+Islamabad,Medina,SV,16,False
+Islamabad,Multan,PA,1,False
+Islamabad,Multan,PJ,1,False
+Islamabad,Multan,PK,1,False
+Islamabad,Muscat,9P,118,True
+Islamabad,Muscat,OV,223,True
+Islamabad,Muscat,PF,141,True
+Islamabad,Muscat,PK,124,True
+Islamabad,Muscat,UZ,2,False
+Islamabad,Najaf,IA,92,True
+Islamabad,Paris,PK,49,True
+Islamabad,Peshawar,ER,10,False
+Islamabad,Peshawar,PK,3,False
+Islamabad,Peshawar,SV,1,False
+Islamabad,Quetta,9P,418,True
+Islamabad,Quetta,ER,70,True
+Islamabad,Quetta,PJ,1,False
+Islamabad,Quetta,PK,261,True
+Islamabad,Ras Al-Khaimah,G9,124,True
+Islamabad,Riyadh,9P,82,True
+Islamabad,Riyadh,ER,105,True
+Islamabad,Riyadh,PA,334,True
+Islamabad,Riyadh,PF,130,True
+Islamabad,Riyadh,PK,204,True
+Islamabad,Riyadh,R5,1,False
+Islamabad,Riyadh,SV,342,True
+Islamabad,Riyadh,XY,370,True
+Islamabad,Rome,P4,1,False
+Islamabad,Sabiha Gokcen,PA,1,False
+Islamabad,Samarkand,PK,2,False
+Islamabad,Sao Paulo,KA,1,False
+Islamabad,Sargodha,HZ,1,False
+Islamabad,Sharjah,9P,804,True
+Islamabad,Sharjah,ER,105,True
+Islamabad,Sharjah,PA,177,True
+Islamabad,Sharjah,PK,198,True
+Islamabad,Shenzhen,PK,1,False
+Islamabad,Sialkot,PK,1,False
+Islamabad,Skardu,PA,201,True
+Islamabad,Skardu,PK,411,True
+Islamabad,Sukkur,PK,140,True
+Islamabad,Tashkent,HY,3,False
+Islamabad,Tashkent,PK,1,False
+Islamabad,Tbilisi,EV,1,False
+Islamabad,Tbilisi,P6,1,False
+Islamabad,Tbilisi,UZ,1,False
+Islamabad,Tianjin,6M,1,False
+Islamabad,Toronto,PK,65,True
+Islamabad,Trabzon,TK,2,False
+Islamabad,UNK,IA,3,False
+Islamabad,Urumqi,6M,1,False
+Islamabad,Urumqi,CZ,161,True
+Islamabad,Urumqi,O2,1,False
+Islamabad,Urumqi,O3,8,False
+Islamabad,Xi'an,PK,1,False
+Islamabad,ZZZ,PA,1,False
+Karachi,Abu Dhabi,ET,1,False
+Karachi,Abu Dhabi,EY,882,True
+Karachi,Abu Dhabi,PA,1,False
+Karachi,Addis Ababa,ET,222,True
+Karachi,Baghdad,IA,80,True
+Karachi,Bahrain,GF,498,True
+Karachi,Bahrain,PK,1,False
+Karachi,Baku,J2,37,True
+Karachi,Baku,J9,8,False
+Karachi,Bangkok,TG,293,True
+Karachi,Bangui,GF,1,False
+Karachi,Beijing,CA,112,True
+Karachi,Colombo,UL,207,True
+Karachi,Damascus,6Q,28,True
+Karachi,Dammam,6Q,2,False
+Karachi,Dammam,9P,1,False
+Karachi,Dammam,PK,84,True
+Karachi,Dammam,XY,1,False
+Karachi,Doha,QR,864,True
+Karachi,Dubai,EK,1353,True
+Karachi,Dubai,ER,1,False
+Karachi,Dubai,FZ,1748,True
+Karachi,Dubai,PA,404,True
+Karachi,Dubai,PK,361,True
+Karachi,Faisalabad,PK,125,True
+Karachi,Gwadar,PK,102,True
+Karachi,Islam Kot,PK,44,True
+Karachi,Islamabad,9P,1018,True
+Karachi,Islamabad,ER,327,True
+Karachi,Islamabad,PA,630,True
+Karachi,Islamabad,PF,652,True
+Karachi,Islamabad,PK,1068,True
+Karachi,Istanbul,PC,283,True
+Karachi,Istanbul,TK,434,True
+Karachi,JUZIC,PK,3,False
+Karachi,Jalalabad,ER,1,False
+Karachi,Jalalabad,PF,2,False
+Karachi,Jeddah,9P,1,False
+Karachi,Jeddah,ER,83,True
+Karachi,Jeddah,F3,58,True
+Karachi,Jeddah,PA,313,True
+Karachi,Jeddah,PF,320,True
+Karachi,Jeddah,PK,469,True
+Karachi,Jeddah,SV,821,True
+Karachi,Jeddah,XY,326,True
+Karachi,Kabul,XY,1,False
+Karachi,Karachi,9P,3,False
+Karachi,Karachi,ER,1,False
+Karachi,Karachi,G9,24,True
+Karachi,Karachi,PA,1,False
+Karachi,Karachi,PF,3,False
+Karachi,Karachi,PK,1,False
+Karachi,Kuala Lumpur,D7,17,False
+Karachi,Kuala Lumpur,OD,154,True
+Karachi,Kuwait,J9,130,True
+Karachi,Lahore,9P,1011,True
+Karachi,Lahore,ER,167,True
+Karachi,Lahore,PA,668,True
+Karachi,Lahore,PF,596,True
+Karachi,Lahore,PK,757,True
+Karachi,Mashhad,HH,33,True
+Karachi,Mashhad,IR,10,False
+Karachi,Mashhad,PK,1,False
+Karachi,Medina,ER,13,False
+Karachi,Medina,IR,1,False
+Karachi,Medina,PA,14,False
+Karachi,Medina,PF,12,False
+Karachi,Medina,PK,145,True
+Karachi,Medina,SV,22,True
+Karachi,Medina,XY,26,True
+Karachi,Multan,PA,11,False
+Karachi,Multan,PF,1,False
+Karachi,Multan,PK,209,True
+Karachi,Muscat,OV,401,True
+Karachi,Muscat,PK,103,True
+Karachi,Muscat,WY,216,True
+Karachi,Nairobi,PK,1,False
+Karachi,Najaf,IA,137,True
+Karachi,Najaf,PK,16,False
+Karachi,Peshawar,9P,312,True
+Karachi,Peshawar,ER,51,True
+Karachi,Peshawar,PK,63,True
+Karachi,Quetta,9P,335,True
+Karachi,Quetta,ER,6,False
+Karachi,Quetta,PK,168,True
+Karachi,Ras Al-Khaimah,G9,1,False
+Karachi,Riyadh,F3,39,True
+Karachi,Riyadh,PK,3,False
+Karachi,Riyadh,SV,356,True
+Karachi,Riyadh,XY,168,True
+Karachi,Salam Kot,PK,1,False
+Karachi,Sharjah,9P,5,False
+Karachi,Sharjah,G9,1291,True
+Karachi,Sharjah,PA,1,False
+Karachi,Sharjah,PK,2,False
+Karachi,Sialkot,PK,2,False
+Karachi,Skardu,PA,14,False
+Karachi,Skardu,PK,79,True
+Karachi,Sui,PK,38,True
+Karachi,Sukkur,PK,218,True
+Karachi,Tehran,IR,21,True
+Karachi,Toronto,PK,62,True
+Karachi,Turbat,PK,100,True
+Karachi,Zhangzhou,CA,29,True
+Lahore,Abu Dhabi,EY,699,True
+Lahore,Abu Dhabi,PA,228,True
+Lahore,Abu Dhabi,PK,124,True
+Lahore,Abu Dhabi,TK,1,False
+Lahore,Al Qassim,PK,3,False
+Lahore,Bahrain,9P,27,True
+Lahore,Bahrain,EY,2,False
+Lahore,Bahrain,GF,255,True
+Lahore,Bahrain,PK,65,True
+Lahore,Baku,J2,124,True
+Lahore,Baku,OV,1,False
+Lahore,Baku,PK,21,True
+Lahore,Bangkok,EY,1,False
+Lahore,Bangkok,TG,372,True
+Lahore,Bishkek,KA,100,True
+Lahore,Colombo,UL,248,True
+Lahore,D.I.Khan,FZ,1,False
+Lahore,Damascus,6Q,2,False
+Lahore,Dammam,9P,88,True
+Lahore,Dammam,PF,121,True
+Lahore,Dammam,PK,196,True
+Lahore,Dammam,XY,192,True
+Lahore,Doha,EY,1,False
+Lahore,Doha,PK,127,True
+Lahore,Doha,QR,886,True
+Lahore,Dubai,EK,645,True
+Lahore,Dubai,ER,175,True
+Lahore,Dubai,EY,4,False
+Lahore,Dubai,FZ,268,True
+Lahore,Dubai,PA,852,True
+Lahore,Dubai,PF,12,False
+Lahore,Dubai,PK,515,True
+Lahore,Dushanbe,SZ,1,False
+Lahore,Gilgit,PK,19,False
+Lahore,Guangzhou,CZ,216,True
+Lahore,Islamabad,PK,7,False
+Lahore,Islamabad,TK,2,False
+Lahore,Istanbul,EY,1,False
+Lahore,Istanbul,TK,568,True
+Lahore,Jakarta,PK,1,False
+Lahore,Jeddah,9P,169,True
+Lahore,Jeddah,ER,181,True
+Lahore,Jeddah,EY,3,False
+Lahore,Jeddah,PA,348,True
+Lahore,Jeddah,PF,351,True
+Lahore,Jeddah,PK,465,True
+Lahore,Jeddah,SV,969,True
+Lahore,Karachi,9P,1159,True
+Lahore,Karachi,ER,175,True
+Lahore,Karachi,EY,9,False
+Lahore,Karachi,PA,730,True
+Lahore,Karachi,PF,654,True
+Lahore,Karachi,PK,856,True
+Lahore,Kuala Lumpur,EY,1,False
+Lahore,Kuala Lumpur,OD,381,True
+Lahore,Kuala Lumpur,PK,63,True
+Lahore,Kuwait,J9,127,True
+Lahore,Kuwait,KU,195,True
+Lahore,Kuwait,PK,33,True
+Lahore,Lahore,PA,1,False
+Lahore,Mashhad,HH,47,True
+Lahore,Medina,ER,10,False
+Lahore,Medina,PA,26,True
+Lahore,Medina,PF,10,False
+Lahore,Medina,PK,187,True
+Lahore,Medina,SV,15,False
+Lahore,Multan,PK,4,False
+Lahore,Muscat,9P,25,True
+Lahore,Muscat,EY,2,False
+Lahore,Muscat,OV,148,True
+Lahore,Muscat,PF,195,True
+Lahore,Muscat,PK,132,True
+Lahore,Najaf,IA,1,False
+Lahore,Paris,PK,2,False
+Lahore,Quetta,ER,30,True
+Lahore,Quetta,EY,1,False
+Lahore,Quetta,PK,158,True
+Lahore,Ras Al-Khaimah,G9,188,True
+Lahore,Riyadh,9P,81,True
+Lahore,Riyadh,EY,6,False
+Lahore,Riyadh,PA,140,True
+Lahore,Riyadh,PF,46,True
+Lahore,Riyadh,PK,185,True
+Lahore,Riyadh,SV,295,True
+Lahore,Riyadh,XY,311,True
+Lahore,Sharjah,9P,741,True
+Lahore,Sharjah,EY,2,False
+Lahore,Sharjah,G9,1,False
+Lahore,Sharjah,PA,198,True
+Lahore,Sharjah,PK,73,True
+Lahore,Skardu,PA,34,True
+Lahore,Skardu,PK,87,True
+Lahore,Tashkent,EY,1,False
+Lahore,Tashkent,HY,37,True
+Lahore,Tashkent,PK,1,False
+Lahore,Tehran,W5,60,True
+Lahore,Toronto,PK,127,True
+Lahore,Urumqi,CZ,6,False
+Multan,Abu Dhabi,3L,126,True
+Multan,Abu Dhabi,EY,1,False
+Multan,Abu Dhabi,PA,1,False
+Multan,Abu Dhabi,PK,1,False
+Multan,Al Qassim,PK,56,True
+Multan,Bahrain,GF,174,True
+Multan,Baku,J2,1,False
+Multan,Bangkok,TG,1,False
+Multan,Dammam,9P,1,False
+Multan,Dammam,PK,33,True
+Multan,Dammam,XY,1,False
+Multan,Doha,QR,236,True
+Multan,Dubai,EK,13,False
+Multan,Dubai,ER,1,False
+Multan,Dubai,FZ,1028,True
+Multan,Dubai,PA,247,True
+Multan,Dubai,PK,174,True
+Multan,Dushanbe,EK,1,False
+Multan,Guangzhou,CZ,1,False
+Multan,Islamabad,PK,1,False
+Multan,Istanbul,TK,2,False
+Multan,Jeddah,9P,1,False
+Multan,Jeddah,PA,317,True
+Multan,Jeddah,PF,301,True
+Multan,Jeddah,PK,192,True
+Multan,Jeddah,SV,376,True
+Multan,Karachi,9P,3,False
+Multan,Karachi,ER,1,False
+Multan,Karachi,PA,12,False
+Multan,Karachi,PF,1,False
+Multan,Karachi,PK,208,True
+Multan,Kuala Lumpur,OD,1,False
+Multan,Kuwait,KU,1,False
+Multan,Lahore,PK,3,False
+Multan,Medina,PA,15,False
+Multan,Medina,PF,5,False
+Multan,Medina,PK,129,True
+Multan,Medina,SV,3,False
+Multan,Multan,PA,1,False
+Multan,Multan,PK,3,False
+Multan,Muscat,OV,187,True
+Multan,Muscat,PK,58,True
+Multan,Quetta,PK,1,False
+Multan,Riyadh,PK,35,True
+Multan,Riyadh,SV,1,False
+Multan,Sharjah,9P,1,False
+Multan,Sharjah,G9,438,True
+Multan,Sharjah,PA,178,True
+Multan,Sharjah,PK,152,True
+Peshawar,Abu Dhabi,EY,3,False
+Peshawar,Abu Dhabi,G9,1,False
+Peshawar,Abu Dhabi,PA,1,False
+Peshawar,Abu Dhabi,PK,413,True
+Peshawar,Bahrain,GF,112,True
+Peshawar,Bahrain,PK,1,False
+Peshawar,Baku,J2,2,False
+Peshawar,Bangkok,TG,2,False
+Peshawar,Bishkek,PK,1,False
+Peshawar,Dammam,9P,1,False
+Peshawar,Dammam,PK,1,False
+Peshawar,Dammam,XY,2,False
+Peshawar,Doha,PK,186,True
+Peshawar,Doha,QR,337,True
+Peshawar,Dubai,EK,298,True
+Peshawar,Dubai,ER,3,False
+Peshawar,Dubai,FZ,49,True
+Peshawar,Dubai,PA,5,False
+Peshawar,Dubai,PK,445,True
+Peshawar,Guangzhou,CZ,2,False
+Peshawar,Islamabad,ER,11,False
+Peshawar,Islamabad,PK,1,False
+Peshawar,Istanbul,TK,3,False
+Peshawar,Jeddah,9P,1,False
+Peshawar,Jeddah,ER,155,True
+Peshawar,Jeddah,PA,3,False
+Peshawar,Jeddah,PF,2,False
+Peshawar,Jeddah,PK,78,True
+Peshawar,Jeddah,QR,1,False
+Peshawar,Jeddah,SV,239,True
+Peshawar,Karachi,9P,316,True
+Peshawar,Karachi,ER,65,True
+Peshawar,Karachi,PA,2,False
+Peshawar,Karachi,PF,3,False
+Peshawar,Karachi,PK,77,True
+Peshawar,Kuala Lumpur,OD,1,False
+Peshawar,Kuwait,KU,2,False
+Peshawar,Lahore,ER,1,False
+Peshawar,Medina,PK,1,False
+Peshawar,Muscat,OV,123,True
+Peshawar,Muscat,PK,55,True
+Peshawar,Quetta,PK,1,False
+Peshawar,Ras Al-Khaimah,G9,180,True
+Peshawar,Riyadh,ER,87,True
+Peshawar,Riyadh,PK,12,False
+Peshawar,Riyadh,SV,120,True
+Peshawar,Sharjah,9P,3,False
+Peshawar,Sharjah,ER,78,True
+Peshawar,Sharjah,G9,429,True
+Peshawar,Sharjah,PA,1,False
+Peshawar,Sharjah,PK,232,True
+Peshawar,Skardu,PK,1,False

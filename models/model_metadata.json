@@ -1,0 +1,106 @@
+{
+  "best_model": "Logistic Regression",
+  "best_params": {
+    "Logistic Regression": {
+      "model__C": 1.0
+    },
+    "Decision Tree": {
+      "model__max_depth": 20,
+      "model__min_samples_leaf": 60
+    },
+    "Random Forest": {
+      "model__max_depth": null,
+      "model__min_samples_leaf": 3
+    }
+  },
+  "features": [
+    "origin",
+    "destination",
+    "airline_code",
+    "flight_number",
+    "sched_hour",
+    "day_of_week",
+    "month",
+    "is_weekend",
+    "is_domestic"
+  ],
+  "categorical_features": [
+    "origin",
+    "destination",
+    "airline_code",
+    "flight_number",
+    "sched_hour",
+    "day_of_week",
+    "month"
+  ],
+  "binary_features": [
+    "is_weekend",
+    "is_domestic"
+  ],
+  "target": "Departure delay >= 15 minutes",
+  "decision_threshold": 0.5,
+  "risk_bands": [
+    {
+      "low": 0.0,
+      "high": 0.4,
+      "name": "Low"
+    },
+    {
+      "low": 0.4,
+      "high": 0.65,
+      "name": "Medium"
+    },
+    {
+      "low": 0.65,
+      "high": 1.0,
+      "name": "High"
+    }
+  ],
+  "train_period": [
+    "2024-03-31",
+    "2025-02-28"
+  ],
+  "test_period": [
+    "2025-03-01",
+    "2025-06-29"
+  ],
+  "final_model_trained_on": [
+    "2024-03-31",
+    "2025-06-29"
+  ],
+  "train_rows": 53280,
+  "test_rows": 17189,
+  "final_rows": 70469,
+  "test_metrics": {
+    "accuracy": 0.6207458258188376,
+    "precision": 0.6553501060927553,
+    "recall": 0.5046096393978294,
+    "f1": 0.5701852706533922,
+    "roc_auc": 0.682111988961451,
+    "brier_score": 0.23152326066900852,
+    "cv_roc_auc_train": 0.6909376515883966
+  },
+  "regression_test_metrics": {
+    "Random Forest regressor": {
+      "mae_min": 42.48792398286899,
+      "median_abs_error_min": 21.200580500850837,
+      "share_within_15_min": 0.34993309674792017
+    },
+    "Baseline: overall median": {
+      "mae_min": 36.938856245273136,
+      "median_abs_error_min": 12.0,
+      "share_within_15_min": 0.6122520216417476
+    },
+    "Baseline: flight's historical median": {
+      "mae_min": 36.70769096515213,
+      "median_abs_error_min": 11.0,
+      "share_within_15_min": 0.6141136773517948
+    }
+  },
+  "regression_target_clip": [
+    -30,
+    300
+  ],
+  "regression_used_in_dashboard": false,
+  "min_support_flights": 20
+}

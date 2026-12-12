@@ -1,0 +1,20 @@
+{
+  "raw_rows": 83350,
+  "exact_duplicates_removed": 1,
+  "non_scheduled_movements_set_aside": 185,
+  "ek_fz_codeshares_removed": 657,
+  "retimed_duplicate_rows_merged": 181,
+  "flights_marked_retimed": 137,
+  "outcome_counts": {
+    "Departed": 70469,
+    "Cancelled": 11798,
+    "Unknown": 59
+  },
+  "cancelled_with_departure_time": 0,
+  "never_departed_listing_rows_flagged": 573,
+  "extreme_delays_flagged": 1420,
+  "early_over_30_flagged": 408,
+  "crossed_midnight": 2709,
+  "clean_rows": 82326,
+  "excluded_rows": 1024
+}

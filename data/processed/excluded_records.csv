@@ -1,0 +1,1025 @@
+raw_row_id,origin,date,destination,flight_number,status_raw,status,scheduled_min,actual_min,exclusion_reason,airline_code
+74323,Karachi,2025-02-05,Beijing,CA-946,Cancelled,Cancelled,1375,,exact duplicate,
+17392,Lahore,2025-05-30,Bangkok,TG-346D,Departed,Departed,180,193.0,non-standard flight number (charter/private),
+18091,Lahore,2025-06-14,Kuala Lumpur,OD1-320,Cancelled,Cancelled,60,,non-standard flight number (charter/private),
+18103,Lahore,2025-06-14,Medina,PK7-307,Departed,Departed,465,467.0,non-standard flight number (charter/private),
+18124,Lahore,2025-06-14,Guangzhou,CZ6-038,Departed,Departed,1305,1312.0,non-standard flight number (charter/private),
+18454,Lahore,2025-06-21,Guangzhou,CZ6-038,Departed,Departed,1305,1306.0,non-standard flight number (charter/private),
+23876,Islamabad,2024-04-04,London STN,HFM-641,Departed,Departed,750,749.0,non-standard flight number (charter/private),
+24855,Islamabad,2024-04-23,London STN,HFM-641,Departed,Departed,720,772.0,non-standard flight number (charter/private),
+25929,Islamabad,2024-05-14,Bishkek,ANK-576,Departed,Departed,1430,79.0,non-standard flight number (charter/private),
+26438,Islamabad,2024-05-24,Bishkek,ANK-6576,Departed,Departed,495,593.0,non-standard flight number (charter/private),
+26439,Islamabad,2024-05-24,Bishkek,ANK-4576,Departed,Departed,910,967.0,non-standard flight number (charter/private),
+26641,Islamabad,2024-05-28,Bishkek,ANK-576,Departed,Departed,1430,23.0,non-standard flight number (charter/private),
+27026,Islamabad,2024-06-05,Bishkek,ANK-576,Departed,Departed,10,220.0,non-standard flight number (charter/private),
+28120,Islamabad,2024-06-26,Dubai Al Maktoum,A6-RAS,Departed,Departed,1080,1159.0,non-standard flight number (charter/private),
+28171,Islamabad,2024-06-27,Dubai Al Maktoum,A6-RAS,Cancelled,Cancelled,1005,,non-standard flight number (charter/private),
+28208,Islamabad,2024-06-27,Dushanbe,SMR-130,Departed,Departed,810,862.0,non-standard flight number (charter/private),
+28337,Islamabad,2024-06-30,Sharjah,MYW-3021,Departed,Departed,1020,249.0,non-standard flight number (charter/private),
+28947,Islamabad,2024-07-11,Dushanbe,SMR-130,Departed,Departed,810,832.0,non-standard flight number (charter/private),
+29308,Islamabad,2024-07-18,Dushanbe,SMR-130,Departed,Departed,810,852.0,non-standard flight number (charter/private),
+30417,Islamabad,2024-08-08,Dushanbe,SMR-130,Departed,Departed,810,812.0,non-standard flight number (charter/private),
+30478,Islamabad,2024-08-09,Ube,ZSCMD,Departed,Departed,960,941.0,non-standard flight number (charter/private),
+30542,Islamabad,2024-08-11,Bishkek,ANK-576,Departed,Departed,10,69.0,non-standard flight number (charter/private),
+30773,Islamabad,2024-08-15,Brize,HFM-541,Departed,Departed,810,843.0,non-standard flight number (charter/private),
+30804,Islamabad,2024-08-15,Dushanbe,SMR-130,Departed,Departed,810,1048.0,non-standard flight number (charter/private),
+31087,Islamabad,2024-08-21,Bishkek,ANK-576,Departed,Departed,10,64.0,non-standard flight number (charter/private),
+31186,Islamabad,2024-08-22,Dushanbe,SMR-130,Departed,Departed,810,1391.0,non-standard flight number (charter/private),
+31463,Islamabad,2024-08-28,Bishkek,ANK-576,Departed,Departed,10,53.0,non-standard flight number (charter/private),
+31474,Islamabad,2024-08-28,Kampala,MXM-3728,Departed,Departed,120,228.0,non-standard flight number (charter/private),
+31527,Islamabad,2024-08-29,Brize,HFM-543,Departed,Departed,820,839.0,non-standard flight number (charter/private),
+31565,Islamabad,2024-08-29,Dushanbe,SMR-130,Departed,Departed,810,1406.0,non-standard flight number (charter/private),
+31685,Islamabad,2024-09-01,Dubai Al Maktoum,A6-RAS,Departed,Departed,990,997.0,non-standard flight number (charter/private),
+31808,Islamabad,2024-09-03,Trabzon,FHY-962,Departed,Departed,910,976.0,non-standard flight number (charter/private),
+31931,Islamabad,2024-09-05,Dushanbe,SMR-130,Departed,Departed,1420,90.0,non-standard flight number (charter/private),
+32056,Islamabad,2024-09-08,Beijing,AME-4503,Departed,Departed,800,880.0,non-standard flight number (charter/private),
+32057,Islamabad,2024-09-08,Bishkek,ANK-576,Departed,Departed,10,81.0,non-standard flight number (charter/private),
+32573,Islamabad,2024-09-18,Bishkek,ANK-576,Departed,Departed,10,43.0,non-standard flight number (charter/private),
+33151,Islamabad,2024-09-29,Bishkek,ANK-576,Departed,Departed,10,133.0,non-standard flight number (charter/private),
+33313,Islamabad,2024-10-02,Bishkek,ANK-576,Departed,Departed,10,110.0,non-standard flight number (charter/private),
+33709,Islamabad,2024-10-10,Bishkek,ANK-4576,Departed,Departed,1220,1315.0,non-standard flight number (charter/private),
+33748,Islamabad,2024-10-10,Dushanbe,SMR-130,Departed,Departed,810,846.0,non-standard flight number (charter/private),
+34019,Islamabad,2024-10-16,Muscat,BRU-8004,Departed,Departed,810,953.0,non-standard flight number (charter/private),
+34522,Islamabad,2024-10-26,Amman,BSC-4011,Departed,Departed,480,258.0,non-standard flight number (charter/private),
+34571,Islamabad,2024-10-27,Bishkek,ANK-576,Departed,Departed,10,86.0,non-standard flight number (charter/private),
+34879,Islamabad,2024-11-02,Bishkek,ANK-586,Cancelled,Cancelled,1050,,non-standard flight number (charter/private),
+35100,Islamabad,2024-11-06,Trabzon,FHY-961,Departed,Departed,910,947.0,non-standard flight number (charter/private),
+35193,Islamabad,2024-11-08,Abu Dhabi,A6-RTS,Departed,Departed,1020,985.0,non-standard flight number (charter/private),
+35737,Islamabad,2024-11-18,Bishkek,ANK-586,Departed,Departed,1280,1409.0,non-standard flight number (charter/private),
+36838,Islamabad,2024-12-14,New Delhi,MYW-9085,Departed,Departed,900,1057.0,non-standard flight number (charter/private),
+38100,Islamabad,2025-01-07,Dubai Al Maktoum,A6-RTS,Departed,Departed,1020,885.0,non-standard flight number (charter/private),
+38963,Islamabad,2025-01-23,Brize,HFM-341,Departed,Departed,890,908.0,non-standard flight number (charter/private),
+39833,Islamabad,2025-02-08,Dubai Al Maktoum,2-TSSA,Departed,Departed,780,773.0,non-standard flight number (charter/private),
+40765,Islamabad,2025-02-26,Tbilisi,EVE-735,Departed,Departed,590,564.0,non-standard flight number (charter/private),
+41219,Islamabad,2025-03-08,Abu Dhabi,AMA-4996,Departed,Departed,740,787.0,non-standard flight number (charter/private),
+44660,Islamabad,2025-05-16,Karachi,9P-675D,Cancelled,Cancelled,95,,non-standard flight number (charter/private),
+44743,Islamabad,2025-05-17,Rome,KRH-201,Departed,Departed,540,617.0,non-standard flight number (charter/private),
+44781,Islamabad,2025-05-18,Karachi,9P-675D,Departed,Departed,95,99.0,non-standard flight number (charter/private),
+45154,Islamabad,2025-05-25,Karachi,9P-673D,Departed,Departed,145,149.0,non-standard flight number (charter/private),
+45174,Islamabad,2025-05-25,Karachi,KTA-704,Departed,Departed,450,474.0,non-standard flight number (charter/private),
+45398,Islamabad,2025-05-29,London LGW,MZM-645,Departed,Departed,720,730.0,non-standard flight number (charter/private),
+45426,Islamabad,2025-05-29,Singapore,T7PSJ,Departed,Departed,465,511.0,non-standard flight number (charter/private),
+45628,Islamabad,2025-06-02,Karachi,PJP2,Departed,Departed,1080,1104.0,non-standard flight number (charter/private),
+45656,Islamabad,2025-06-03,Karachi,9P-673D,Departed,Departed,140,145.0,non-standard flight number (charter/private),
+45727,Islamabad,2025-06-04,HAS,JAG-1328,Departed,Departed,150,104.0,non-standard flight number (charter/private),
+45760,Islamabad,2025-06-04,Abu Dhabi,RCH-800,Departed,Departed,840,902.0,non-standard flight number (charter/private),
+46276,Islamabad,2025-06-13,Urumqi,CSS234,Departed,Departed,775,754.0,non-standard flight number (charter/private),
+46290,Islamabad,2025-06-13,Lahore,APESL,Departed,Departed,1050,1077.0,non-standard flight number (charter/private),
+46312,Islamabad,2025-06-14,London,BA2-160,Departed,Departed,20,61.0,non-standard flight number (charter/private),
+46347,Islamabad,2025-06-14,Kashgar,CZ6-034,Departed,Departed,760,762.0,non-standard flight number (charter/private),
+46400,Islamabad,2025-06-15,Dushanbe,CFKBC,Departed,Departed,755,754.0,non-standard flight number (charter/private),
+46494,Islamabad,2025-06-17,Karachi,9P-675D,Departed,Departed,385,490.0,non-standard flight number (charter/private),
+46511,Islamabad,2025-06-17,Karachi,9P-673D,Departed,Departed,740,904.0,non-standard flight number (charter/private),
+46569,Islamabad,2025-06-18,UNK,ZSCMD,Cancelled,Cancelled,1020,,non-standard flight number (charter/private),
+46600,Islamabad,2025-06-19,Manchester,HFM431,Departed,Departed,360,571.0,non-standard flight number (charter/private),
+46678,Islamabad,2025-06-20,Lahore,APJDW,Departed,Departed,930,907.0,non-standard flight number (charter/private),
+46685,Islamabad,2025-06-20,Lahore,APESL,Departed,Departed,1110,1139.0,non-standard flight number (charter/private),
+46704,Islamabad,2025-06-21,London,BA2-160,Departed,Departed,20,140.0,non-standard flight number (charter/private),
+46736,Islamabad,2025-06-21,Kashgar,CZ6-034,Departed,Departed,760,749.0,non-standard flight number (charter/private),
+46803,Islamabad,2025-06-22,Lahore,APESL,Departed,Departed,1170,1180.0,non-standard flight number (charter/private),
+46868,Islamabad,2025-06-23,Lahore,NST2,Departed,Departed,1290,1326.0,non-standard flight number (charter/private),
+46901,Islamabad,2025-06-24,Moscow SVO,GLX9809,Departed,Departed,720,1110.0,non-standard flight number (charter/private),
+46903,Islamabad,2025-06-24,Abu Dhabi,PK-261D,Departed,Departed,750,758.0,non-standard flight number (charter/private),
+46904,Islamabad,2025-06-24,Dammam,PK-245D,Departed,Departed,750,873.0,non-standard flight number (charter/private),
+47062,Islamabad,2025-06-27,Bishkek,GLX9821,Departed,Departed,600,620.0,non-standard flight number (charter/private),
+47084,Islamabad,2025-06-27,Lahore,APESL,Departed,Departed,1080,1180.0,non-standard flight number (charter/private),
+47103,Islamabad,2025-06-28,Bishkek,GLX9823,Departed,Departed,60,703.0,non-standard flight number (charter/private),
+47232,Multan,2024-04-01,Dubai,EK-02117,Departed,Departed,165,151.0,non-standard flight number (charter/private),
+47605,Multan,2024-04-27,Dubai,EK-02356,Departed,Departed,1005,1006.0,non-standard flight number (charter/private),
+47635,Multan,2024-04-29,Dubai,EK-02356,Departed,Departed,1005,1026.0,non-standard flight number (charter/private),
+47665,Multan,2024-05-01,Dubai,EK-02356,Departed,Departed,1005,1038.0,non-standard flight number (charter/private),
+47680,Multan,2024-05-02,Dubai,EK-02356,Departed,Departed,1005,1125.0,non-standard flight number (charter/private),
+47710,Multan,2024-05-04,Dubai,EK-02356,Departed,Departed,1005,1032.0,non-standard flight number (charter/private),
+47741,Multan,2024-05-06,Dubai,EK-02356,Departed,Departed,1005,1013.0,non-standard flight number (charter/private),
+47769,Multan,2024-05-08,Dubai,EK-02356,Departed,Departed,1005,1004.0,non-standard flight number (charter/private),
+47833,Multan,2024-05-13,Dubai,EK-02356,Departed,Departed,1005,1009.0,non-standard flight number (charter/private),
+47862,Multan,2024-05-15,Dubai,EK-02356,Departed,Departed,1005,1005.0,non-standard flight number (charter/private),
+47877,Multan,2024-05-16,Dubai,EK-02356,Departed,Departed,1005,1004.0,non-standard flight number (charter/private),
+47901,Multan,2024-05-18,Dubai,EK-02356,Departed,Departed,1005,1003.0,non-standard flight number (charter/private),
+47932,Multan,2024-05-20,Dubai,EK-02356,Departed,Departed,1005,1015.0,non-standard flight number (charter/private),
+47959,Multan,2024-05-22,Bishkek,ANK-4588,Cancelled,Cancelled,315,,non-standard flight number (charter/private),
+47960,Multan,2024-05-22,Dubai,EK-02356,Departed,Departed,1005,1002.0,non-standard flight number (charter/private),
+47974,Multan,2024-05-23,Dubai,EK-02356,Departed,Departed,1005,1012.0,non-standard flight number (charter/private),
+48049,Multan,2024-05-29,Dubai,EK-02356,Departed,Departed,1005,1018.0,non-standard flight number (charter/private),
+48062,Multan,2024-05-30,Dubai,EK-02356,Departed,Departed,1005,1011.0,non-standard flight number (charter/private),
+48085,Multan,2024-06-01,Dubai,EK-02356,Departed,Departed,1005,1018.0,non-standard flight number (charter/private),
+48109,Multan,2024-06-03,Dubai,EK-02356,Departed,Departed,1005,1015.0,non-standard flight number (charter/private),
+48132,Multan,2024-06-05,Dubai,EK-02356,Departed,Departed,1005,1024.0,non-standard flight number (charter/private),
+48167,Multan,2024-06-08,Dubai,EK-02356,Departed,Departed,1005,1004.0,non-standard flight number (charter/private),
+48220,Multan,2024-06-12,Dubai,EK-02356,Departed,Departed,1005,1017.0,non-standard flight number (charter/private),
+48235,Multan,2024-06-13,Dubai,EK-02356,Departed,Departed,1005,1029.0,non-standard flight number (charter/private),
+48264,Multan,2024-06-15,Dubai,EK-02356,Departed,Departed,1005,1015.0,non-standard flight number (charter/private),
+48292,Multan,2024-06-17,Dubai,EK-02356,Departed,Departed,1005,1075.0,non-standard flight number (charter/private),
+48318,Multan,2024-06-19,Dubai,EK-02356,Departed,Departed,1005,1003.0,non-standard flight number (charter/private),
+48332,Multan,2024-06-20,Dubai,EK-02356,Departed,Departed,1005,1015.0,non-standard flight number (charter/private),
+48356,Multan,2024-06-22,Dubai,EK-02356,Departed,Departed,1005,1016.0,non-standard flight number (charter/private),
+48387,Multan,2024-06-24,Dubai,EK-02356,Departed,Departed,1005,1020.0,non-standard flight number (charter/private),
+48414,Multan,2024-06-26,Dubai,EK-02356,Departed,Departed,1005,1012.0,non-standard flight number (charter/private),
+48428,Multan,2024-06-27,Dubai,EK-02356,Departed,Departed,1005,1023.0,non-standard flight number (charter/private),
+48452,Multan,2024-06-29,Dubai,EK-02356,Departed,Departed,1005,1017.0,non-standard flight number (charter/private),
+48482,Multan,2024-07-01,Dubai,EK-02356,Departed,Departed,1005,1008.0,non-standard flight number (charter/private),
+48545,Multan,2024-07-06,Dubai,EK-02356,Departed,Departed,1005,1063.0,non-standard flight number (charter/private),
+48572,Multan,2024-07-08,Dubai,EK-02356,Departed,Departed,1005,1015.0,non-standard flight number (charter/private),
+48600,Multan,2024-07-10,Dubai,EK-02356,Departed,Departed,1005,1038.0,non-standard flight number (charter/private),
+48635,Multan,2024-07-13,Dubai,EK-02356,Departed,Departed,1005,963.0,non-standard flight number (charter/private),
+48684,Multan,2024-07-17,Dubai,EK-02356,Departed,Departed,1005,1050.0,non-standard flight number (charter/private),
+48699,Multan,2024-07-18,Dubai,EK-02356,Departed,Departed,1005,1045.0,non-standard flight number (charter/private),
+48724,Multan,2024-07-20,Dubai,EK-02356,Departed,Departed,1005,1012.0,non-standard flight number (charter/private),
+48753,Multan,2024-07-22,Dubai,EK-02356,Departed,Departed,1005,1028.0,non-standard flight number (charter/private),
+48781,Multan,2024-07-24,Dubai,EK-02356,Departed,Departed,1005,1025.0,non-standard flight number (charter/private),
+48797,Multan,2024-07-25,Dubai,EK-02356,Departed,Departed,1005,1008.0,non-standard flight number (charter/private),
+48827,Multan,2024-07-27,Dubai,EK-02356,Departed,Departed,1005,1029.0,non-standard flight number (charter/private),
+48859,Multan,2024-07-29,Dubai,EK-02356,Departed,Departed,1005,1009.0,non-standard flight number (charter/private),
+48888,Multan,2024-07-31,Dubai,EK-02356,Departed,Departed,1005,1167.0,non-standard flight number (charter/private),
+48931,Multan,2024-08-03,Dubai,EK-02356,Departed,Departed,1005,1023.0,non-standard flight number (charter/private),
+48965,Multan,2024-08-05,Dubai,EK-02356,Departed,Departed,1005,1028.0,non-standard flight number (charter/private),
+48992,Multan,2024-08-07,Dubai,EK-02356,Departed,Departed,1005,1037.0,non-standard flight number (charter/private),
+49008,Multan,2024-08-08,Dubai,EK-02356,Departed,Departed,1005,1016.0,non-standard flight number (charter/private),
+49038,Multan,2024-08-10,Dubai,EK-02356,Departed,Departed,1005,1042.0,non-standard flight number (charter/private),
+49070,Multan,2024-08-12,Dubai,EK-02356,Departed,Departed,1005,1041.0,non-standard flight number (charter/private),
+49097,Multan,2024-08-14,Dubai,EK-02356,Departed,Departed,1005,1024.0,non-standard flight number (charter/private),
+49113,Multan,2024-08-15,Dubai,EK-02356,Departed,Departed,1005,1022.0,non-standard flight number (charter/private),
+49139,Multan,2024-08-17,Dubai,EK-02356,Departed,Departed,1005,1028.0,non-standard flight number (charter/private),
+49172,Multan,2024-08-19,Dubai,EK-02356,Departed,Departed,1005,1060.0,non-standard flight number (charter/private),
+49203,Multan,2024-08-21,Dubai,EK-02356,Departed,Departed,1005,1015.0,non-standard flight number (charter/private),
+49218,Multan,2024-08-22,Dubai,EK-02356,Departed,Departed,1005,1010.0,non-standard flight number (charter/private),
+49246,Multan,2024-08-24,Dubai,EK-02356,Departed,Departed,1005,1040.0,non-standard flight number (charter/private),
+49279,Multan,2024-08-26,Dubai,EK-02356,Departed,Departed,1005,1015.0,non-standard flight number (charter/private),
+49310,Multan,2024-08-28,Dubai,EK-02356,Departed,Departed,1005,1047.0,non-standard flight number (charter/private),
+49324,Multan,2024-08-29,Bishkek,ANK-4532,Departed,Departed,1120,1250.0,non-standard flight number (charter/private),
+49325,Multan,2024-08-29,Dubai,EK-02356,Departed,Departed,1005,1022.0,non-standard flight number (charter/private),
+49349,Multan,2024-08-31,Dubai,EK-02356,Departed,Departed,1005,1030.0,non-standard flight number (charter/private),
+49382,Multan,2024-09-02,Bishkek,ANK-4532,Departed,Departed,1120,31.0,non-standard flight number (charter/private),
+49383,Multan,2024-09-02,Dubai,EK-02356,Departed,Departed,1005,1026.0,non-standard flight number (charter/private),
+49424,Multan,2024-09-05,Dubai,EK-02356,Departed,Departed,1005,1031.0,non-standard flight number (charter/private),
+49449,Multan,2024-09-07,Dubai,EK-02356,Departed,Departed,1005,1041.0,non-standard flight number (charter/private),
+49482,Multan,2024-09-09,Bishkek,ANK-4532,Departed,Departed,1420,98.0,non-standard flight number (charter/private),
+49483,Multan,2024-09-09,Dubai,EK-02356,Departed,Departed,1005,1012.0,non-standard flight number (charter/private),
+49514,Multan,2024-09-11,Dubai,EK-02356,Departed,Departed,1005,1015.0,non-standard flight number (charter/private),
+49529,Multan,2024-09-12,Dubai,EK-02356,Departed,Departed,1005,1039.0,non-standard flight number (charter/private),
+49558,Multan,2024-09-14,Dubai,EK-02356,Departed,Departed,1005,1010.0,non-standard flight number (charter/private),
+49589,Multan,2024-09-16,Dubai,EK-02356,Departed,Departed,1005,1016.0,non-standard flight number (charter/private),
+49618,Multan,2024-09-18,Dubai,EK-02356,Departed,Departed,1005,1008.0,non-standard flight number (charter/private),
+49632,Multan,2024-09-19,Dubai,EK-02356,Departed,Departed,1005,1002.0,non-standard flight number (charter/private),
+49661,Multan,2024-09-21,Dubai,EK-02356,Departed,Departed,1005,1005.0,non-standard flight number (charter/private),
+49694,Multan,2024-09-23,Dubai,EK-02356,Departed,Departed,1005,1005.0,non-standard flight number (charter/private),
+49721,Multan,2024-09-25,Dubai,EK-02356,Departed,Departed,1005,1017.0,non-standard flight number (charter/private),
+49735,Multan,2024-09-26,Dubai,EK-02356,Departed,Departed,1005,1009.0,non-standard flight number (charter/private),
+49764,Multan,2024-09-28,Dubai,EK-02356,Departed,Departed,1005,1037.0,non-standard flight number (charter/private),
+49797,Multan,2024-09-30,Dubai,EK-02356,Departed,Departed,1005,1046.0,non-standard flight number (charter/private),
+49828,Multan,2024-10-02,Dubai,EK-02356,Departed,Departed,1005,1019.0,non-standard flight number (charter/private),
+49843,Multan,2024-10-03,Dubai,EK-02356,Departed,Departed,1005,1013.0,non-standard flight number (charter/private),
+49873,Multan,2024-10-05,Dubai,EK-02356,Departed,Departed,1005,1028.0,non-standard flight number (charter/private),
+49905,Multan,2024-10-07,Dubai,EK-02356,Departed,Departed,1005,1050.0,non-standard flight number (charter/private),
+49934,Multan,2024-10-09,Dubai,EK-02356,Departed,Departed,1005,1000.0,non-standard flight number (charter/private),
+49949,Multan,2024-10-10,Dubai,EK-02356,Departed,Departed,1005,1000.0,non-standard flight number (charter/private),
+49979,Multan,2024-10-12,Dubai,EK-02356,Departed,Departed,1005,1011.0,non-standard flight number (charter/private),
+50009,Multan,2024-10-14,Dubai,EK-02356,Departed,Departed,1005,1009.0,non-standard flight number (charter/private),
+50037,Multan,2024-10-16,Dubai,EK-02356,Departed,Departed,1005,1085.0,non-standard flight number (charter/private),
+50099,Multan,2024-10-23,Dubai,EK-02355,Departed,Departed,945,930.0,non-standard flight number (charter/private),
+50115,Multan,2024-10-24,Dubai,EK-02356,Departed,Departed,1005,1035.0,non-standard flight number (charter/private),
+50145,Multan,2024-10-26,Dubai,EK-02356,Departed,Departed,1005,1025.0,non-standard flight number (charter/private),
+50164,Multan,2024-10-27,Dubai,EK-02117,Departed,Departed,990,993.0,non-standard flight number (charter/private),
+50292,Multan,2024-11-06,Dubai,EK-02356,Departed,Departed,820,831.0,non-standard flight number (charter/private),
+52974,Multan,2025-06-26,Dubai,EK-02116,Cancelled,Cancelled,105,,non-standard flight number (charter/private),
+52984,Multan,2025-06-26,Bishkek,ANK-4531,Cancelled,Cancelled,765,,non-standard flight number (charter/private),
+82884,Karachi,2025-06-23,Islamabad,ER1-504,Cancelled,Cancelled,15,,non-standard flight number (charter/private),
+82996,Karachi,2025-06-24,Medina,PK-743D,Cancelled,Cancelled,1305,,non-standard flight number (charter/private),
+47218,Multan,2024-03-31,Dubai,EK-2103,Departed,Departed,680,701.0,EK codeshare of an FZ flight already listed,EK
+47219,Multan,2024-03-31,Dubai,EK-2117,Cancelled,Cancelled,980,,EK codeshare of an FZ flight already listed,EK
+47244,Multan,2024-04-02,Dubai,EK-2103,Departed,Departed,680,698.0,EK codeshare of an FZ flight already listed,EK
+47245,Multan,2024-04-02,Dubai,EK-2117,Departed,Departed,165,167.0,EK codeshare of an FZ flight already listed,EK
+47257,Multan,2024-04-03,Dubai,EK-2011,Departed,Departed,1005,1004.0,EK codeshare of an FZ flight already listed,EK
+47258,Multan,2024-04-03,Dubai,EK-2103,Departed,Departed,680,677.0,EK codeshare of an FZ flight already listed,EK
+47259,Multan,2024-04-03,Dubai,EK-2117,Departed,Departed,165,166.0,EK codeshare of an FZ flight already listed,EK
+47271,Multan,2024-04-04,Dubai,EK-2011,Departed,Departed,1005,997.0,EK codeshare of an FZ flight already listed,EK
+47272,Multan,2024-04-04,Dubai,EK-2103,Departed,Departed,680,697.0,EK codeshare of an FZ flight already listed,EK
+47273,Multan,2024-04-04,Dubai,EK-2117,Departed,Departed,165,191.0,EK codeshare of an FZ flight already listed,EK
+47287,Multan,2024-04-05,Dubai,EK-2103,Departed,Departed,680,688.0,EK codeshare of an FZ flight already listed,EK
+47288,Multan,2024-04-05,Dubai,EK-2117,Departed,Departed,165,173.0,EK codeshare of an FZ flight already listed,EK
+47301,Multan,2024-04-06,Dubai,EK-2011,Departed,Departed,1005,1008.0,EK codeshare of an FZ flight already listed,EK
+47302,Multan,2024-04-06,Dubai,EK-2103,Departed,Departed,680,681.0,EK codeshare of an FZ flight already listed,EK
+47303,Multan,2024-04-06,Dubai,EK-2117,Departed,Departed,165,180.0,EK codeshare of an FZ flight already listed,EK
+47318,Multan,2024-04-07,Dubai,EK-2103,Departed,Departed,680,708.0,EK codeshare of an FZ flight already listed,EK
+47319,Multan,2024-04-07,Dubai,EK-2117,Departed,Departed,165,176.0,EK codeshare of an FZ flight already listed,EK
+47330,Multan,2024-04-08,Dubai,EK-2011,Departed,Departed,1005,1029.0,EK codeshare of an FZ flight already listed,EK
+47331,Multan,2024-04-08,Dubai,EK-2103,Departed,Departed,680,707.0,EK codeshare of an FZ flight already listed,EK
+47332,Multan,2024-04-08,Dubai,EK-2117,Departed,Departed,165,163.0,EK codeshare of an FZ flight already listed,EK
+47344,Multan,2024-04-09,Dubai,EK-2103,Departed,Departed,680,671.0,EK codeshare of an FZ flight already listed,EK
+47345,Multan,2024-04-09,Dubai,EK-2117,Departed,Departed,165,175.0,EK codeshare of an FZ flight already listed,EK
+47358,Multan,2024-04-10,Dubai,EK-2011,Departed,Departed,1005,1027.0,EK codeshare of an FZ flight already listed,EK
+47359,Multan,2024-04-10,Dubai,EK-2103,Departed,Departed,680,697.0,EK codeshare of an FZ flight already listed,EK
+47373,Multan,2024-04-11,Dubai,EK-2011,Departed,Departed,1005,1025.0,EK codeshare of an FZ flight already listed,EK
+47374,Multan,2024-04-11,Dubai,EK-2103,Departed,Departed,680,674.0,EK codeshare of an FZ flight already listed,EK
+47375,Multan,2024-04-11,Dubai,EK-2117,Departed,Departed,165,169.0,EK codeshare of an FZ flight already listed,EK
+47390,Multan,2024-04-12,Dubai,EK-2103,Departed,Departed,680,681.0,EK codeshare of an FZ flight already listed,EK
+47391,Multan,2024-04-12,Dubai,EK-2117,Departed,Departed,165,182.0,EK codeshare of an FZ flight already listed,EK
+47403,Multan,2024-04-13,Dubai,EK-2011,Departed,Departed,1005,1009.0,EK codeshare of an FZ flight already listed,EK
+47404,Multan,2024-04-13,Dubai,EK-2103,Departed,Departed,680,686.0,EK codeshare of an FZ flight already listed,EK
+47405,Multan,2024-04-13,Dubai,EK-2117,Departed,Departed,165,165.0,EK codeshare of an FZ flight already listed,EK
+47420,Multan,2024-04-14,Dubai,EK-2103,Departed,Departed,680,697.0,EK codeshare of an FZ flight already listed,EK
+47421,Multan,2024-04-14,Dubai,EK-2117,Departed,Departed,165,162.0,EK codeshare of an FZ flight already listed,EK
+47432,Multan,2024-04-15,Dubai,EK-2011,Departed,Departed,1005,1006.0,EK codeshare of an FZ flight already listed,EK
+47433,Multan,2024-04-15,Dubai,EK-2103,Departed,Departed,680,710.0,EK codeshare of an FZ flight already listed,EK
+47434,Multan,2024-04-15,Dubai,EK-2117,Departed,Departed,165,212.0,EK codeshare of an FZ flight already listed,EK
+47446,Multan,2024-04-16,Dubai,EK-2103,Departed,Departed,680,833.0,EK codeshare of an FZ flight already listed,EK
+47447,Multan,2024-04-16,Dubai,EK-2117,Departed,Departed,165,178.0,EK codeshare of an FZ flight already listed,EK
+47462,Multan,2024-04-17,Dubai,EK-2011,Cancelled,Cancelled,1005,,EK codeshare of an FZ flight already listed,EK
+47463,Multan,2024-04-17,Dubai,EK-2103,Cancelled,Cancelled,680,,EK codeshare of an FZ flight already listed,EK
+47464,Multan,2024-04-17,Dubai,EK-2117,Cancelled,Cancelled,165,,EK codeshare of an FZ flight already listed,EK
+47474,Multan,2024-04-18,Dubai,EK-2011,Departed,Departed,1005,1038.0,EK codeshare of an FZ flight already listed,EK
+47475,Multan,2024-04-18,Dubai,EK-2103,Departed,Departed,680,692.0,EK codeshare of an FZ flight already listed,EK
+47476,Multan,2024-04-18,Dubai,EK-2117,Departed,Departed,165,199.0,EK codeshare of an FZ flight already listed,EK
+47507,Multan,2024-04-20,Dubai,EK-2011,Departed,Departed,1005,1017.0,EK codeshare of an FZ flight already listed,EK
+47508,Multan,2024-04-20,Dubai,EK-2103,Departed,Departed,680,709.0,EK codeshare of an FZ flight already listed,EK
+47509,Multan,2024-04-20,Dubai,EK-2117,Departed,Departed,165,170.0,EK codeshare of an FZ flight already listed,EK
+47524,Multan,2024-04-21,Dubai,EK-2103,Departed,Departed,680,682.0,EK codeshare of an FZ flight already listed,EK
+47525,Multan,2024-04-21,Dubai,EK-2117,Departed,Departed,165,233.0,EK codeshare of an FZ flight already listed,EK
+47535,Multan,2024-04-22,Dubai,EK-2011,Departed,Departed,1005,1011.0,EK codeshare of an FZ flight already listed,EK
+47536,Multan,2024-04-22,Dubai,EK-2103,Departed,Departed,680,681.0,EK codeshare of an FZ flight already listed,EK
+47537,Multan,2024-04-22,Dubai,EK-2117,Departed,Departed,165,168.0,EK codeshare of an FZ flight already listed,EK
+47549,Multan,2024-04-23,Dubai,EK-2103,Departed,Departed,680,693.0,EK codeshare of an FZ flight already listed,EK
+47550,Multan,2024-04-23,Dubai,EK-2117,Departed,Departed,165,174.0,EK codeshare of an FZ flight already listed,EK
+47565,Multan,2024-04-24,Dubai,EK-2103,Departed,Departed,680,688.0,EK codeshare of an FZ flight already listed,EK
+47566,Multan,2024-04-24,Dubai,EK-2117,Departed,Departed,165,176.0,EK codeshare of an FZ flight already listed,EK
+47591,Multan,2024-04-26,Dubai,EK-2103,Departed,Departed,680,709.0,EK codeshare of an FZ flight already listed,EK
+47592,Multan,2024-04-26,Dubai,EK-2117,Departed,Departed,165,180.0,EK codeshare of an FZ flight already listed,EK
+47606,Multan,2024-04-27,Dubai,EK-2103,Departed,Departed,680,669.0,EK codeshare of an FZ flight already listed,EK
+47607,Multan,2024-04-27,Dubai,EK-2117,Departed,Departed,165,172.0,EK codeshare of an FZ flight already listed,EK
+47622,Multan,2024-04-28,Dubai,EK-2103,Departed,Departed,680,672.0,EK codeshare of an FZ flight already listed,EK
+47623,Multan,2024-04-28,Dubai,EK-2117,Departed,Departed,165,173.0,EK codeshare of an FZ flight already listed,EK
+47636,Multan,2024-04-29,Dubai,EK-2103,Departed,Departed,680,684.0,EK codeshare of an FZ flight already listed,EK
+47637,Multan,2024-04-29,Dubai,EK-2117,Departed,Departed,165,159.0,EK codeshare of an FZ flight already listed,EK
+47650,Multan,2024-04-30,Dubai,EK-2103,Departed,Departed,680,672.0,EK codeshare of an FZ flight already listed,EK
+47666,Multan,2024-05-01,Dubai,EK-2103,Departed,Departed,680,678.0,EK codeshare of an FZ flight already listed,EK
+47667,Multan,2024-05-01,Dubai,EK-2117,Departed,Departed,165,175.0,EK codeshare of an FZ flight already listed,EK
+47681,Multan,2024-05-02,Dubai,EK-2103,Departed,Departed,680,807.0,EK codeshare of an FZ flight already listed,EK
+47697,Multan,2024-05-03,Dubai,EK-2103,Departed,Departed,680,704.0,EK codeshare of an FZ flight already listed,EK
+47698,Multan,2024-05-03,Dubai,EK-2117,Departed,Departed,165,159.0,EK codeshare of an FZ flight already listed,EK
+47711,Multan,2024-05-04,Dubai,EK-2103,Departed,Departed,680,683.0,EK codeshare of an FZ flight already listed,EK
+47712,Multan,2024-05-04,Dubai,EK-2117,Departed,Departed,165,177.0,EK codeshare of an FZ flight already listed,EK
+47729,Multan,2024-05-05,Dubai,EK-2103,Departed,Departed,680,670.0,EK codeshare of an FZ flight already listed,EK
+47730,Multan,2024-05-05,Dubai,EK-2117,Departed,Departed,165,190.0,EK codeshare of an FZ flight already listed,EK
+47742,Multan,2024-05-06,Dubai,EK-2103,Departed,Departed,680,670.0,EK codeshare of an FZ flight already listed,EK
+47743,Multan,2024-05-06,Dubai,EK-2117,Departed,Departed,165,184.0,EK codeshare of an FZ flight already listed,EK
+47755,Multan,2024-05-07,Dubai,EK-2103,Departed,Departed,680,691.0,EK codeshare of an FZ flight already listed,EK
+47756,Multan,2024-05-07,Dubai,EK-2117,Departed,Departed,165,170.0,EK codeshare of an FZ flight already listed,EK
+47770,Multan,2024-05-08,Dubai,EK-2103,Departed,Departed,680,694.0,EK codeshare of an FZ flight already listed,EK
+47771,Multan,2024-05-08,Dubai,EK-2117,Departed,Departed,165,220.0,EK codeshare of an FZ flight already listed,EK
+47834,Multan,2024-05-13,Dubai,EK-2103,Departed,Departed,680,687.0,EK codeshare of an FZ flight already listed,EK
+47835,Multan,2024-05-13,Dubai,EK-2117,Departed,Departed,165,168.0,EK codeshare of an FZ flight already listed,EK
+47847,Multan,2024-05-14,Dubai,EK-2103,Departed,Departed,680,731.0,EK codeshare of an FZ flight already listed,EK
+47848,Multan,2024-05-14,Dubai,EK-2117,Departed,Departed,165,159.0,EK codeshare of an FZ flight already listed,EK
+47863,Multan,2024-05-15,Dubai,EK-2103,Departed,Departed,680,709.0,EK codeshare of an FZ flight already listed,EK
+47864,Multan,2024-05-15,Dubai,EK-2117,Departed,Departed,165,177.0,EK codeshare of an FZ flight already listed,EK
+47878,Multan,2024-05-16,Dubai,EK-2103,Departed,Departed,680,687.0,EK codeshare of an FZ flight already listed,EK
+47879,Multan,2024-05-16,Dubai,EK-2117,Departed,Departed,165,174.0,EK codeshare of an FZ flight already listed,EK
+47902,Multan,2024-05-18,Dubai,EK-2103,Departed,Departed,680,690.0,EK codeshare of an FZ flight already listed,EK
+47903,Multan,2024-05-18,Dubai,EK-2117,Departed,Departed,165,174.0,EK codeshare of an FZ flight already listed,EK
+47918,Multan,2024-05-19,Dubai,EK-2103,Departed,Departed,680,671.0,EK codeshare of an FZ flight already listed,EK
+47919,Multan,2024-05-19,Dubai,EK-2117,Departed,Departed,165,140.0,EK codeshare of an FZ flight already listed,EK
+47933,Multan,2024-05-20,Dubai,EK-2103,Departed,Departed,680,661.0,EK codeshare of an FZ flight already listed,EK
+47946,Multan,2024-05-21,Dubai,EK-2103,Departed,Departed,680,680.0,EK codeshare of an FZ flight already listed,EK
+47947,Multan,2024-05-21,Dubai,EK-2117,Departed,Departed,165,170.0,EK codeshare of an FZ flight already listed,EK
+47961,Multan,2024-05-22,Dubai,EK-2103,Departed,Departed,680,681.0,EK codeshare of an FZ flight already listed,EK
+47962,Multan,2024-05-22,Dubai,EK-2117,Departed,Departed,165,156.0,EK codeshare of an FZ flight already listed,EK
+47975,Multan,2024-05-23,Dubai,EK-2103,Departed,Departed,680,666.0,EK codeshare of an FZ flight already listed,EK
+47976,Multan,2024-05-23,Dubai,EK-2117,Departed,Departed,165,186.0,EK codeshare of an FZ flight already listed,EK
+47991,Multan,2024-05-24,Dubai,EK-2103,Departed,Departed,680,692.0,EK codeshare of an FZ flight already listed,EK
+47992,Multan,2024-05-24,Dubai,EK-2117,Departed,Departed,165,158.0,EK codeshare of an FZ flight already listed,EK
+48017,Multan,2024-05-26,Dubai,EK-2103,Departed,Departed,680,685.0,EK codeshare of an FZ flight already listed,EK
+48018,Multan,2024-05-26,Dubai,EK-2117,Departed,Departed,165,176.0,EK codeshare of an FZ flight already listed,EK
+48050,Multan,2024-05-29,Dubai,EK-2103,Departed,Departed,680,695.0,EK codeshare of an FZ flight already listed,EK
+48051,Multan,2024-05-29,Dubai,EK-2117,Departed,Departed,165,179.0,EK codeshare of an FZ flight already listed,EK
+48063,Multan,2024-05-30,Dubai,EK-2103,Departed,Departed,680,680.0,EK codeshare of an FZ flight already listed,EK
+48064,Multan,2024-05-30,Dubai,EK-2117,Departed,Departed,165,176.0,EK codeshare of an FZ flight already listed,EK
+48086,Multan,2024-06-01,Dubai,EK-2103,Departed,Departed,680,668.0,EK codeshare of an FZ flight already listed,EK
+48087,Multan,2024-06-01,Dubai,EK-2117,Departed,Departed,165,180.0,EK codeshare of an FZ flight already listed,EK
+48098,Multan,2024-06-02,Dubai,EK-2103,Departed,Departed,680,693.0,EK codeshare of an FZ flight already listed,EK
+48099,Multan,2024-06-02,Dubai,EK-2117,Departed,Departed,165,180.0,EK codeshare of an FZ flight already listed,EK
+48110,Multan,2024-06-03,Dubai,EK-2103,Departed,Departed,680,687.0,EK codeshare of an FZ flight already listed,EK
+48111,Multan,2024-06-03,Dubai,EK-2117,Departed,Departed,165,172.0,EK codeshare of an FZ flight already listed,EK
+48133,Multan,2024-06-05,Dubai,EK-2103,Departed,Departed,680,676.0,EK codeshare of an FZ flight already listed,EK
+48134,Multan,2024-06-05,Dubai,EK-2117,Departed,Departed,165,163.0,EK codeshare of an FZ flight already listed,EK
+48155,Multan,2024-06-07,Dubai,EK-2103,Departed,Departed,680,679.0,EK codeshare of an FZ flight already listed,EK
+48156,Multan,2024-06-07,Dubai,EK-2117,Departed,Departed,165,179.0,EK codeshare of an FZ flight already listed,EK
+48168,Multan,2024-06-08,Dubai,EK-2103,Departed,Departed,680,685.0,EK codeshare of an FZ flight already listed,EK
+48169,Multan,2024-06-08,Dubai,EK-2117,Departed,Departed,165,171.0,EK codeshare of an FZ flight already listed,EK
+48182,Multan,2024-06-09,Dubai,EK-2103,Departed,Departed,680,672.0,EK codeshare of an FZ flight already listed,EK
+48206,Multan,2024-06-11,Dubai,EK-2103,Departed,Departed,680,678.0,EK codeshare of an FZ flight already listed,EK
+48207,Multan,2024-06-11,Dubai,EK-2117,Departed,Departed,165,163.0,EK codeshare of an FZ flight already listed,EK
+48221,Multan,2024-06-12,Dubai,EK-2103,Departed,Departed,680,673.0,EK codeshare of an FZ flight already listed,EK
+48222,Multan,2024-06-12,Dubai,EK-2117,Departed,Departed,165,177.0,EK codeshare of an FZ flight already listed,EK
+48236,Multan,2024-06-13,Dubai,EK-2103,Departed,Departed,680,711.0,EK codeshare of an FZ flight already listed,EK
+48237,Multan,2024-06-13,Dubai,EK-2117,Departed,Departed,165,164.0,EK codeshare of an FZ flight already listed,EK
+48250,Multan,2024-06-14,Dubai,EK-2103,Departed,Departed,680,687.0,EK codeshare of an FZ flight already listed,EK
+48251,Multan,2024-06-14,Dubai,EK-2117,Departed,Departed,165,168.0,EK codeshare of an FZ flight already listed,EK
+48265,Multan,2024-06-15,Dubai,EK-2103,Departed,Departed,680,680.0,EK codeshare of an FZ flight already listed,EK
+48266,Multan,2024-06-15,Dubai,EK-2117,Departed,Departed,165,166.0,EK codeshare of an FZ flight already listed,EK
+48279,Multan,2024-06-16,Dubai,EK-2103,Departed,Departed,680,672.0,EK codeshare of an FZ flight already listed,EK
+48280,Multan,2024-06-16,Dubai,EK-2117,Departed,Departed,165,149.0,EK codeshare of an FZ flight already listed,EK
+48293,Multan,2024-06-17,Dubai,EK-2103,Departed,Departed,680,676.0,EK codeshare of an FZ flight already listed,EK
+48294,Multan,2024-06-17,Dubai,EK-2117,Departed,Departed,165,162.0,EK codeshare of an FZ flight already listed,EK
+48306,Multan,2024-06-18,Dubai,EK-2103,Departed,Departed,680,675.0,EK codeshare of an FZ flight already listed,EK
+48307,Multan,2024-06-18,Dubai,EK-2117,Departed,Departed,165,181.0,EK codeshare of an FZ flight already listed,EK
+48319,Multan,2024-06-19,Dubai,EK-2103,Departed,Departed,680,681.0,EK codeshare of an FZ flight already listed,EK
+48320,Multan,2024-06-19,Dubai,EK-2117,Departed,Departed,165,176.0,EK codeshare of an FZ flight already listed,EK
+48333,Multan,2024-06-20,Dubai,EK-2103,Departed,Departed,680,687.0,EK codeshare of an FZ flight already listed,EK
+48334,Multan,2024-06-20,Dubai,EK-2117,Departed,Departed,165,178.0,EK codeshare of an FZ flight already listed,EK
+48357,Multan,2024-06-22,Dubai,EK-2103,Departed,Departed,680,680.0,EK codeshare of an FZ flight already listed,EK
+48358,Multan,2024-06-22,Dubai,EK-2117,Departed,Departed,165,188.0,EK codeshare of an FZ flight already listed,EK
+48372,Multan,2024-06-23,Dubai,EK-2103,Departed,Departed,680,693.0,EK codeshare of an FZ flight already listed,EK
+48373,Multan,2024-06-23,Dubai,EK-2117,Departed,Departed,165,182.0,EK codeshare of an FZ flight already listed,EK
+48388,Multan,2024-06-24,Dubai,EK-2103,Departed,Departed,680,700.0,EK codeshare of an FZ flight already listed,EK
+48389,Multan,2024-06-24,Dubai,EK-2117,Departed,Departed,165,187.0,EK codeshare of an FZ flight already listed,EK
+48400,Multan,2024-06-25,Dubai,EK-2103,Departed,Departed,680,694.0,EK codeshare of an FZ flight already listed,EK
+48401,Multan,2024-06-25,Dubai,EK-2117,Departed,Departed,165,183.0,EK codeshare of an FZ flight already listed,EK
+48415,Multan,2024-06-26,Dubai,EK-2103,Departed,Departed,680,707.0,EK codeshare of an FZ flight already listed,EK
+48416,Multan,2024-06-26,Dubai,EK-2117,Departed,Departed,165,182.0,EK codeshare of an FZ flight already listed,EK
+48429,Multan,2024-06-27,Dubai,EK-2103,Departed,Departed,680,678.0,EK codeshare of an FZ flight already listed,EK
+48430,Multan,2024-06-27,Dubai,EK-2117,Departed,Departed,165,167.0,EK codeshare of an FZ flight already listed,EK
+48441,Multan,2024-06-28,Dubai,EK-2103,Departed,Departed,680,692.0,EK codeshare of an FZ flight already listed,EK
+48442,Multan,2024-06-28,Dubai,EK-2117,Departed,Departed,165,181.0,EK codeshare of an FZ flight already listed,EK
+48453,Multan,2024-06-29,Dubai,EK-2103,Departed,Departed,680,688.0,EK codeshare of an FZ flight already listed,EK
+48454,Multan,2024-06-29,Dubai,EK-2117,Departed,Departed,165,227.0,EK codeshare of an FZ flight already listed,EK
+48468,Multan,2024-06-30,Dubai,EK-2103,Departed,Departed,680,701.0,EK codeshare of an FZ flight already listed,EK
+48469,Multan,2024-06-30,Dubai,EK-2117,Departed,Departed,165,177.0,EK codeshare of an FZ flight already listed,EK
+48483,Multan,2024-07-01,Dubai,EK-2103,Departed,Departed,680,684.0,EK codeshare of an FZ flight already listed,EK
+48484,Multan,2024-07-01,Dubai,EK-2117,Departed,Departed,165,177.0,EK codeshare of an FZ flight already listed,EK
+48496,Multan,2024-07-02,Dubai,EK-2103,Departed,Departed,680,713.0,EK codeshare of an FZ flight already listed,EK
+48497,Multan,2024-07-02,Dubai,EK-2117,Departed,Departed,165,182.0,EK codeshare of an FZ flight already listed,EK
+48533,Multan,2024-07-05,Dubai,EK-2103,Departed,Departed,680,699.0,EK codeshare of an FZ flight already listed,EK
+48534,Multan,2024-07-05,Dubai,EK-2117,Departed,Departed,165,181.0,EK codeshare of an FZ flight already listed,EK
+48546,Multan,2024-07-06,Dubai,EK-2103,Departed,Departed,680,691.0,EK codeshare of an FZ flight already listed,EK
+48547,Multan,2024-07-06,Dubai,EK-2117,Departed,Departed,165,169.0,EK codeshare of an FZ flight already listed,EK
+48560,Multan,2024-07-07,Dubai,EK-2103,Departed,Departed,680,739.0,EK codeshare of an FZ flight already listed,EK
+48561,Multan,2024-07-07,Dubai,EK-2117,Departed,Departed,165,189.0,EK codeshare of an FZ flight already listed,EK
+48573,Multan,2024-07-08,Dubai,EK-2103,Departed,Departed,680,698.0,EK codeshare of an FZ flight already listed,EK
+48574,Multan,2024-07-08,Dubai,EK-2117,Departed,Departed,165,182.0,EK codeshare of an FZ flight already listed,EK
+48587,Multan,2024-07-09,Dubai,EK-2103,Departed,Departed,680,722.0,EK codeshare of an FZ flight already listed,EK
+48601,Multan,2024-07-10,Dubai,EK-2103,Departed,Departed,680,697.0,EK codeshare of an FZ flight already listed,EK
+48602,Multan,2024-07-10,Dubai,EK-2117,Departed,Departed,165,169.0,EK codeshare of an FZ flight already listed,EK
+48623,Multan,2024-07-12,Dubai,EK-2103,Departed,Departed,680,693.0,EK codeshare of an FZ flight already listed,EK
+48624,Multan,2024-07-12,Dubai,EK-2117,Departed,Departed,165,171.0,EK codeshare of an FZ flight already listed,EK
+48636,Multan,2024-07-13,Dubai,EK-2103,Departed,Departed,680,703.0,EK codeshare of an FZ flight already listed,EK
+48637,Multan,2024-07-13,Dubai,EK-2117,Departed,Departed,165,212.0,EK codeshare of an FZ flight already listed,EK
+48649,Multan,2024-07-14,Dubai,EK-2103,Departed,Departed,680,693.0,EK codeshare of an FZ flight already listed,EK
+48650,Multan,2024-07-14,Dubai,EK-2117,Departed,Departed,165,157.0,EK codeshare of an FZ flight already listed,EK
+48672,Multan,2024-07-16,Dubai,EK-2103,Departed,Departed,680,671.0,EK codeshare of an FZ flight already listed,EK
+48673,Multan,2024-07-16,Dubai,EK-2117,Departed,Departed,165,164.0,EK codeshare of an FZ flight already listed,EK
+48685,Multan,2024-07-17,Dubai,EK-2103,Departed,Departed,680,670.0,EK codeshare of an FZ flight already listed,EK
+48686,Multan,2024-07-17,Dubai,EK-2117,Departed,Departed,165,181.0,EK codeshare of an FZ flight already listed,EK
+48700,Multan,2024-07-18,Dubai,EK-2103,Departed,Departed,680,679.0,EK codeshare of an FZ flight already listed,EK
+48701,Multan,2024-07-18,Dubai,EK-2117,Departed,Departed,165,242.0,EK codeshare of an FZ flight already listed,EK
+48711,Multan,2024-07-19,Dubai,EK-2103,Departed,Departed,680,692.0,EK codeshare of an FZ flight already listed,EK
+48725,Multan,2024-07-20,Dubai,EK-2103,Departed,Departed,680,689.0,EK codeshare of an FZ flight already listed,EK
+48726,Multan,2024-07-20,Dubai,EK-2117,Departed,Departed,165,183.0,EK codeshare of an FZ flight already listed,EK
+48740,Multan,2024-07-21,Dubai,EK-2103,Departed,Departed,680,685.0,EK codeshare of an FZ flight already listed,EK
+48741,Multan,2024-07-21,Dubai,EK-2117,Departed,Departed,165,170.0,EK codeshare of an FZ flight already listed,EK
+48754,Multan,2024-07-22,Dubai,EK-2103,Departed,Departed,680,680.0,EK codeshare of an FZ flight already listed,EK
+48755,Multan,2024-07-22,Dubai,EK-2117,Departed,Departed,165,191.0,EK codeshare of an FZ flight already listed,EK
+48767,Multan,2024-07-23,Dubai,EK-2103,Departed,Departed,680,696.0,EK codeshare of an FZ flight already listed,EK
+48768,Multan,2024-07-23,Dubai,EK-2117,Departed,Departed,165,176.0,EK codeshare of an FZ flight already listed,EK
+48782,Multan,2024-07-24,Dubai,EK-2103,Departed,Departed,680,697.0,EK codeshare of an FZ flight already listed,EK
+48783,Multan,2024-07-24,Dubai,EK-2117,Departed,Departed,165,182.0,EK codeshare of an FZ flight already listed,EK
+48798,Multan,2024-07-25,Dubai,EK-2103,Departed,Departed,680,678.0,EK codeshare of an FZ flight already listed,EK
+48799,Multan,2024-07-25,Dubai,EK-2117,Departed,Departed,165,176.0,EK codeshare of an FZ flight already listed,EK
+48813,Multan,2024-07-26,Dubai,EK-2103,Departed,Departed,680,673.0,EK codeshare of an FZ flight already listed,EK
+48814,Multan,2024-07-26,Dubai,EK-2117,Departed,Departed,165,192.0,EK codeshare of an FZ flight already listed,EK
+48828,Multan,2024-07-27,Dubai,EK-2103,Departed,Departed,680,686.0,EK codeshare of an FZ flight already listed,EK
+48829,Multan,2024-07-27,Dubai,EK-2117,Departed,Departed,165,179.0,EK codeshare of an FZ flight already listed,EK
+48845,Multan,2024-07-28,Dubai,EK-2103,Departed,Departed,680,679.0,EK codeshare of an FZ flight already listed,EK
+48846,Multan,2024-07-28,Dubai,EK-2117,Departed,Departed,165,189.0,EK codeshare of an FZ flight already listed,EK
+48860,Multan,2024-07-29,Dubai,EK-2103,Departed,Departed,680,680.0,EK codeshare of an FZ flight already listed,EK
+48861,Multan,2024-07-29,Dubai,EK-2117,Departed,Departed,165,206.0,EK codeshare of an FZ flight already listed,EK
+48874,Multan,2024-07-30,Dubai,EK-2103,Departed,Departed,680,687.0,EK codeshare of an FZ flight already listed,EK
+48875,Multan,2024-07-30,Dubai,EK-2117,Departed,Departed,165,173.0,EK codeshare of an FZ flight already listed,EK
+48889,Multan,2024-07-31,Dubai,EK-2103,Departed,Departed,680,692.0,EK codeshare of an FZ flight already listed,EK
+48890,Multan,2024-07-31,Dubai,EK-2117,Departed,Departed,165,173.0,EK codeshare of an FZ flight already listed,EK
+48916,Multan,2024-08-02,Dubai,EK-2103,Departed,Departed,680,691.0,EK codeshare of an FZ flight already listed,EK
+48917,Multan,2024-08-02,Dubai,EK-2117,Departed,Departed,165,191.0,EK codeshare of an FZ flight already listed,EK
+48932,Multan,2024-08-03,Dubai,EK-2103,Departed,Departed,680,686.0,EK codeshare of an FZ flight already listed,EK
+48933,Multan,2024-08-03,Dubai,EK-2117,Departed,Departed,165,311.0,EK codeshare of an FZ flight already listed,EK
+48950,Multan,2024-08-04,Dubai,EK-2103,Departed,Departed,680,699.0,EK codeshare of an FZ flight already listed,EK
+48951,Multan,2024-08-04,Dubai,EK-2117,Departed,Departed,165,170.0,EK codeshare of an FZ flight already listed,EK
+48966,Multan,2024-08-05,Dubai,EK-2103,Departed,Departed,680,686.0,EK codeshare of an FZ flight already listed,EK
+48967,Multan,2024-08-05,Dubai,EK-2117,Departed,Departed,165,176.0,EK codeshare of an FZ flight already listed,EK
+48993,Multan,2024-08-07,Dubai,EK-2103,Departed,Departed,680,695.0,EK codeshare of an FZ flight already listed,EK
+48994,Multan,2024-08-07,Dubai,EK-2117,Departed,Departed,165,176.0,EK codeshare of an FZ flight already listed,EK
+49009,Multan,2024-08-08,Dubai,EK-2103,Departed,Departed,680,677.0,EK codeshare of an FZ flight already listed,EK
+49010,Multan,2024-08-08,Dubai,EK-2117,Departed,Departed,165,173.0,EK codeshare of an FZ flight already listed,EK
+49024,Multan,2024-08-09,Dubai,EK-2103,Departed,Departed,680,678.0,EK codeshare of an FZ flight already listed,EK
+49025,Multan,2024-08-09,Dubai,EK-2117,Departed,Departed,165,174.0,EK codeshare of an FZ flight already listed,EK
+49039,Multan,2024-08-10,Dubai,EK-2103,Departed,Departed,680,691.0,EK codeshare of an FZ flight already listed,EK
+49040,Multan,2024-08-10,Dubai,EK-2117,Departed,Departed,165,192.0,EK codeshare of an FZ flight already listed,EK
+49057,Multan,2024-08-11,Dubai,EK-2103,Departed,Departed,680,688.0,EK codeshare of an FZ flight already listed,EK
+49058,Multan,2024-08-11,Dubai,EK-2117,Departed,Departed,165,175.0,EK codeshare of an FZ flight already listed,EK
+49071,Multan,2024-08-12,Dubai,EK-2103,Departed,Departed,680,679.0,EK codeshare of an FZ flight already listed,EK
+49072,Multan,2024-08-12,Dubai,EK-2117,Departed,Departed,165,171.0,EK codeshare of an FZ flight already listed,EK
+49098,Multan,2024-08-14,Dubai,EK-2103,Departed,Departed,680,684.0,EK codeshare of an FZ flight already listed,EK
+49099,Multan,2024-08-14,Dubai,EK-2117,Departed,Departed,165,186.0,EK codeshare of an FZ flight already listed,EK
+49114,Multan,2024-08-15,Dubai,EK-2103,Departed,Departed,680,696.0,EK codeshare of an FZ flight already listed,EK
+49115,Multan,2024-08-15,Dubai,EK-2117,Departed,Departed,165,177.0,EK codeshare of an FZ flight already listed,EK
+49140,Multan,2024-08-17,Dubai,EK-2103,Departed,Departed,680,683.0,EK codeshare of an FZ flight already listed,EK
+49141,Multan,2024-08-17,Dubai,EK-2117,Departed,Departed,165,177.0,EK codeshare of an FZ flight already listed,EK
+49158,Multan,2024-08-18,Dubai,EK-2103,Departed,Departed,680,709.0,EK codeshare of an FZ flight already listed,EK
+49159,Multan,2024-08-18,Dubai,EK-2117,Departed,Departed,165,244.0,EK codeshare of an FZ flight already listed,EK
+49173,Multan,2024-08-19,Dubai,EK-2103,Departed,Departed,680,672.0,EK codeshare of an FZ flight already listed,EK
+49174,Multan,2024-08-19,Dubai,EK-2117,Departed,Departed,165,183.0,EK codeshare of an FZ flight already listed,EK
+49187,Multan,2024-08-20,Dubai,EK-2103,Departed,Departed,680,712.0,EK codeshare of an FZ flight already listed,EK
+49188,Multan,2024-08-20,Dubai,EK-2117,Departed,Departed,165,166.0,EK codeshare of an FZ flight already listed,EK
+49204,Multan,2024-08-21,Dubai,EK-2103,Departed,Departed,680,672.0,EK codeshare of an FZ flight already listed,EK
+49205,Multan,2024-08-21,Dubai,EK-2117,Departed,Departed,165,175.0,EK codeshare of an FZ flight already listed,EK
+49219,Multan,2024-08-22,Dubai,EK-2103,Departed,Departed,680,680.0,EK codeshare of an FZ flight already listed,EK
+49220,Multan,2024-08-22,Dubai,EK-2117,Departed,Departed,165,170.0,EK codeshare of an FZ flight already listed,EK
+49233,Multan,2024-08-23,Dubai,EK-2103,Departed,Departed,680,710.0,EK codeshare of an FZ flight already listed,EK
+49234,Multan,2024-08-23,Dubai,EK-2117,Departed,Departed,165,183.0,EK codeshare of an FZ flight already listed,EK
+49247,Multan,2024-08-24,Dubai,EK-2103,Departed,Departed,680,677.0,EK codeshare of an FZ flight already listed,EK
+49248,Multan,2024-08-24,Dubai,EK-2117,Departed,Departed,165,170.0,EK codeshare of an FZ flight already listed,EK
+49266,Multan,2024-08-25,Dubai,EK-2103,Departed,Departed,680,688.0,EK codeshare of an FZ flight already listed,EK
+49267,Multan,2024-08-25,Dubai,EK-2117,Departed,Departed,165,183.0,EK codeshare of an FZ flight already listed,EK
+49280,Multan,2024-08-26,Dubai,EK-2103,Departed,Departed,680,683.0,EK codeshare of an FZ flight already listed,EK
+49281,Multan,2024-08-26,Dubai,EK-2117,Departed,Departed,165,173.0,EK codeshare of an FZ flight already listed,EK
+49295,Multan,2024-08-27,Dubai,EK-2103,Departed,Departed,680,678.0,EK codeshare of an FZ flight already listed,EK
+49311,Multan,2024-08-28,Dubai,EK-2103,Departed,Departed,680,706.0,EK codeshare of an FZ flight already listed,EK
+49312,Multan,2024-08-28,Dubai,EK-2117,Departed,Departed,165,201.0,EK codeshare of an FZ flight already listed,EK
+49327,Multan,2024-08-29,Dubai,EK-2117,Departed,Departed,165,169.0,EK codeshare of an FZ flight already listed,EK
+49350,Multan,2024-08-31,Dubai,EK-2103,Departed,Departed,680,697.0,EK codeshare of an FZ flight already listed,EK
+49351,Multan,2024-08-31,Dubai,EK-2117,Departed,Departed,165,192.0,EK codeshare of an FZ flight already listed,EK
+49368,Multan,2024-09-01,Dubai,EK-2103,Departed,Departed,680,701.0,EK codeshare of an FZ flight already listed,EK
+49369,Multan,2024-09-01,Dubai,EK-2117,Departed,Departed,165,183.0,EK codeshare of an FZ flight already listed,EK
+49384,Multan,2024-09-02,Dubai,EK-2103,Departed,Departed,680,680.0,EK codeshare of an FZ flight already listed,EK
+49385,Multan,2024-09-02,Dubai,EK-2117,Departed,Departed,165,163.0,EK codeshare of an FZ flight already listed,EK
+49398,Multan,2024-09-03,Dubai,EK-2103,Departed,Departed,680,698.0,EK codeshare of an FZ flight already listed,EK
+49399,Multan,2024-09-03,Dubai,EK-2117,Departed,Departed,165,181.0,EK codeshare of an FZ flight already listed,EK
+49425,Multan,2024-09-05,Dubai,EK-2103,Departed,Departed,680,686.0,EK codeshare of an FZ flight already listed,EK
+49426,Multan,2024-09-05,Dubai,EK-2117,Departed,Departed,165,175.0,EK codeshare of an FZ flight already listed,EK
+49450,Multan,2024-09-07,Dubai,EK-2103,Departed,Departed,680,1103.0,EK codeshare of an FZ flight already listed,EK
+49451,Multan,2024-09-07,Dubai,EK-2117,Departed,Departed,165,175.0,EK codeshare of an FZ flight already listed,EK
+49468,Multan,2024-09-08,Dubai,EK-2103,Departed,Departed,680,702.0,EK codeshare of an FZ flight already listed,EK
+49469,Multan,2024-09-08,Dubai,EK-2117,Departed,Departed,165,178.0,EK codeshare of an FZ flight already listed,EK
+49484,Multan,2024-09-09,Dubai,EK-2103,Departed,Departed,680,686.0,EK codeshare of an FZ flight already listed,EK
+49485,Multan,2024-09-09,Dubai,EK-2117,Departed,Departed,165,160.0,EK codeshare of an FZ flight already listed,EK
+49498,Multan,2024-09-10,Dubai,EK-2103,Departed,Departed,680,677.0,EK codeshare of an FZ flight already listed,EK
+49499,Multan,2024-09-10,Dubai,EK-2117,Departed,Departed,165,188.0,EK codeshare of an FZ flight already listed,EK
+49515,Multan,2024-09-11,Dubai,EK-2103,Departed,Departed,680,679.0,EK codeshare of an FZ flight already listed,EK
+49516,Multan,2024-09-11,Dubai,EK-2117,Departed,Departed,165,173.0,EK codeshare of an FZ flight already listed,EK
+49530,Multan,2024-09-12,Dubai,EK-2103,Departed,Departed,680,693.0,EK codeshare of an FZ flight already listed,EK
+49531,Multan,2024-09-12,Dubai,EK-2117,Departed,Departed,165,177.0,EK codeshare of an FZ flight already listed,EK
+49545,Multan,2024-09-13,Dubai,EK-2103,Departed,Departed,680,669.0,EK codeshare of an FZ flight already listed,EK
+49546,Multan,2024-09-13,Dubai,EK-2117,Departed,Departed,165,177.0,EK codeshare of an FZ flight already listed,EK
+49559,Multan,2024-09-14,Dubai,EK-2103,Departed,Departed,680,673.0,EK codeshare of an FZ flight already listed,EK
+49560,Multan,2024-09-14,Dubai,EK-2117,Departed,Departed,165,172.0,EK codeshare of an FZ flight already listed,EK
+49574,Multan,2024-09-15,Dubai,EK-2103,Departed,Departed,680,693.0,EK codeshare of an FZ flight already listed,EK
+49575,Multan,2024-09-15,Dubai,EK-2117,Departed,Departed,165,167.0,EK codeshare of an FZ flight already listed,EK
+49590,Multan,2024-09-16,Dubai,EK-2103,Departed,Departed,680,683.0,EK codeshare of an FZ flight already listed,EK
+49591,Multan,2024-09-16,Dubai,EK-2117,Departed,Departed,165,162.0,EK codeshare of an FZ flight already listed,EK
+49604,Multan,2024-09-17,Dubai,EK-2103,Departed,Departed,680,682.0,EK codeshare of an FZ flight already listed,EK
+49605,Multan,2024-09-17,Dubai,EK-2117,Departed,Departed,165,178.0,EK codeshare of an FZ flight already listed,EK
+49619,Multan,2024-09-18,Dubai,EK-2103,Departed,Departed,680,689.0,EK codeshare of an FZ flight already listed,EK
+49620,Multan,2024-09-18,Dubai,EK-2117,Departed,Departed,165,171.0,EK codeshare of an FZ flight already listed,EK
+49633,Multan,2024-09-19,Dubai,EK-2103,Departed,Departed,680,684.0,EK codeshare of an FZ flight already listed,EK
+49634,Multan,2024-09-19,Dubai,EK-2117,Departed,Departed,165,174.0,EK codeshare of an FZ flight already listed,EK
+49648,Multan,2024-09-20,Dubai,EK-2103,Departed,Departed,680,688.0,EK codeshare of an FZ flight already listed,EK
+49649,Multan,2024-09-20,Dubai,EK-2117,Departed,Departed,165,169.0,EK codeshare of an FZ flight already listed,EK
+49662,Multan,2024-09-21,Dubai,EK-2103,Departed,Departed,680,737.0,EK codeshare of an FZ flight already listed,EK
+49663,Multan,2024-09-21,Dubai,EK-2117,Departed,Departed,165,812.0,EK codeshare of an FZ flight already listed,EK
+49680,Multan,2024-09-22,Dubai,EK-2103,Departed,Departed,680,687.0,EK codeshare of an FZ flight already listed,EK
+49681,Multan,2024-09-22,Dubai,EK-2117,Departed,Departed,165,169.0,EK codeshare of an FZ flight already listed,EK
+49695,Multan,2024-09-23,Dubai,EK-2103,Departed,Departed,680,691.0,EK codeshare of an FZ flight already listed,EK
+49696,Multan,2024-09-23,Dubai,EK-2117,Departed,Departed,165,209.0,EK codeshare of an FZ flight already listed,EK
+49722,Multan,2024-09-25,Dubai,EK-2103,Departed,Departed,680,711.0,EK codeshare of an FZ flight already listed,EK
+49723,Multan,2024-09-25,Dubai,EK-2117,Departed,Departed,165,160.0,EK codeshare of an FZ flight already listed,EK
+49736,Multan,2024-09-26,Dubai,EK-2103,Departed,Departed,680,709.0,EK codeshare of an FZ flight already listed,EK
+49737,Multan,2024-09-26,Dubai,EK-2117,Departed,Departed,165,174.0,EK codeshare of an FZ flight already listed,EK
+49751,Multan,2024-09-27,Dubai,EK-2103,Departed,Departed,680,698.0,EK codeshare of an FZ flight already listed,EK
+49752,Multan,2024-09-27,Dubai,EK-2117,Departed,Departed,165,164.0,EK codeshare of an FZ flight already listed,EK
+49765,Multan,2024-09-28,Dubai,EK-2103,Departed,Departed,680,687.0,EK codeshare of an FZ flight already listed,EK
+49766,Multan,2024-09-28,Dubai,EK-2117,Departed,Departed,165,164.0,EK codeshare of an FZ flight already listed,EK
+49783,Multan,2024-09-29,Dubai,EK-2103,Departed,Departed,680,709.0,EK codeshare of an FZ flight already listed,EK
+49784,Multan,2024-09-29,Dubai,EK-2117,Departed,Departed,165,172.0,EK codeshare of an FZ flight already listed,EK
+49798,Multan,2024-09-30,Dubai,EK-2103,Departed,Departed,680,702.0,EK codeshare of an FZ flight already listed,EK
+49799,Multan,2024-09-30,Dubai,EK-2117,Departed,Departed,165,190.0,EK codeshare of an FZ flight already listed,EK
+49812,Multan,2024-10-01,Dubai,EK-2103,Departed,Departed,680,695.0,EK codeshare of an FZ flight already listed,EK
+49813,Multan,2024-10-01,Dubai,EK-2117,Departed,Departed,165,196.0,EK codeshare of an FZ flight already listed,EK
+49829,Multan,2024-10-02,Dubai,EK-2103,Departed,Departed,680,723.0,EK codeshare of an FZ flight already listed,EK
+49830,Multan,2024-10-02,Dubai,EK-2117,Departed,Departed,165,203.0,EK codeshare of an FZ flight already listed,EK
+49844,Multan,2024-10-03,Dubai,EK-2103,Departed,Departed,680,689.0,EK codeshare of an FZ flight already listed,EK
+49845,Multan,2024-10-03,Dubai,EK-2117,Departed,Departed,165,191.0,EK codeshare of an FZ flight already listed,EK
+49859,Multan,2024-10-04,Dubai,EK-2103,Departed,Departed,680,671.0,EK codeshare of an FZ flight already listed,EK
+49860,Multan,2024-10-04,Dubai,EK-2117,Departed,Departed,165,174.0,EK codeshare of an FZ flight already listed,EK
+49874,Multan,2024-10-05,Dubai,EK-2103,Departed,Departed,680,696.0,EK codeshare of an FZ flight already listed,EK
+49875,Multan,2024-10-05,Dubai,EK-2117,Departed,Departed,165,158.0,EK codeshare of an FZ flight already listed,EK
+49891,Multan,2024-10-06,Dubai,EK-2103,Departed,Departed,680,697.0,EK codeshare of an FZ flight already listed,EK
+49892,Multan,2024-10-06,Dubai,EK-2117,Departed,Departed,165,209.0,EK codeshare of an FZ flight already listed,EK
+49906,Multan,2024-10-07,Dubai,EK-2103,Departed,Departed,680,697.0,EK codeshare of an FZ flight already listed,EK
+49907,Multan,2024-10-07,Dubai,EK-2117,Departed,Departed,165,183.0,EK codeshare of an FZ flight already listed,EK
+49919,Multan,2024-10-08,Dubai,EK-2103,Departed,Departed,680,690.0,EK codeshare of an FZ flight already listed,EK
+49920,Multan,2024-10-08,Dubai,EK-2117,Departed,Departed,165,179.0,EK codeshare of an FZ flight already listed,EK
+49935,Multan,2024-10-09,Dubai,EK-2103,Departed,Departed,680,685.0,EK codeshare of an FZ flight already listed,EK
+49936,Multan,2024-10-09,Dubai,EK-2117,Departed,Departed,165,158.0,EK codeshare of an FZ flight already listed,EK
+49950,Multan,2024-10-10,Dubai,EK-2103,Departed,Departed,680,673.0,EK codeshare of an FZ flight already listed,EK
+49951,Multan,2024-10-10,Dubai,EK-2117,Departed,Departed,165,171.0,EK codeshare of an FZ flight already listed,EK
+49965,Multan,2024-10-11,Dubai,EK-2103,Departed,Departed,680,674.0,EK codeshare of an FZ flight already listed,EK
+49966,Multan,2024-10-11,Dubai,EK-2117,Departed,Departed,165,159.0,EK codeshare of an FZ flight already listed,EK
+49981,Multan,2024-10-12,Dubai,EK-2117,Departed,Departed,165,157.0,EK codeshare of an FZ flight already listed,EK
+50010,Multan,2024-10-14,Dubai,EK-2103,Departed,Departed,680,679.0,EK codeshare of an FZ flight already listed,EK
+50011,Multan,2024-10-14,Dubai,EK-2117,Departed,Departed,165,175.0,EK codeshare of an FZ flight already listed,EK
+50022,Multan,2024-10-15,Dubai,EK-2103,Departed,Departed,680,725.0,EK codeshare of an FZ flight already listed,EK
+50023,Multan,2024-10-15,Dubai,EK-2117,Departed,Departed,165,185.0,EK codeshare of an FZ flight already listed,EK
+50038,Multan,2024-10-16,Dubai,EK-2103,Departed,Departed,680,683.0,EK codeshare of an FZ flight already listed,EK
+50039,Multan,2024-10-16,Dubai,EK-2117,Departed,Departed,165,178.0,EK codeshare of an FZ flight already listed,EK
+50052,Multan,2024-10-18,Dubai,EK-2103,Departed,Departed,680,696.0,EK codeshare of an FZ flight already listed,EK
+50053,Multan,2024-10-18,Dubai,EK-2117,Departed,Departed,165,192.0,EK codeshare of an FZ flight already listed,EK
+50065,Multan,2024-10-20,Dubai,EK-2103,Departed,Departed,680,670.0,EK codeshare of an FZ flight already listed,EK
+50066,Multan,2024-10-20,Dubai,EK-2117,Departed,Departed,165,164.0,EK codeshare of an FZ flight already listed,EK
+50100,Multan,2024-10-23,Dubai,EK-2102,Departed,Departed,620,606.0,EK codeshare of an FZ flight already listed,EK
+50101,Multan,2024-10-23,Dubai,EK-2116,Departed,Departed,105,85.0,EK codeshare of an FZ flight already listed,EK
+50116,Multan,2024-10-24,Dubai,EK-2103,Departed,Departed,680,680.0,EK codeshare of an FZ flight already listed,EK
+50117,Multan,2024-10-24,Dubai,EK-2117,Departed,Departed,165,209.0,EK codeshare of an FZ flight already listed,EK
+50131,Multan,2024-10-25,Dubai,EK-2103,Departed,Departed,680,687.0,EK codeshare of an FZ flight already listed,EK
+50132,Multan,2024-10-25,Dubai,EK-2117,Departed,Departed,165,183.0,EK codeshare of an FZ flight already listed,EK
+50146,Multan,2024-10-26,Dubai,EK-2103,Departed,Departed,680,685.0,EK codeshare of an FZ flight already listed,EK
+50147,Multan,2024-10-26,Dubai,EK-2117,Departed,Departed,165,175.0,EK codeshare of an FZ flight already listed,EK
+50165,Multan,2024-10-27,Dubai,EK-2103,Departed,Departed,755,758.0,EK codeshare of an FZ flight already listed,EK
+50166,Multan,2024-10-27,Dubai,EK-2117,Cancelled,Cancelled,165,,EK codeshare of an FZ flight already listed,EK
+50181,Multan,2024-10-28,Dubai,EK-2103,Departed,Departed,755,775.0,EK codeshare of an FZ flight already listed,EK
+50182,Multan,2024-10-28,Dubai,EK-2117,Departed,Departed,990,1009.0,EK codeshare of an FZ flight already listed,EK
+50191,Multan,2024-10-29,Dubai,EK-2103,Departed,Departed,755,756.0,EK codeshare of an FZ flight already listed,EK
+50192,Multan,2024-10-29,Dubai,EK-2117,Departed,Departed,990,989.0,EK codeshare of an FZ flight already listed,EK
+50217,Multan,2024-10-31,Dubai,EK-2103,Departed,Departed,755,761.0,EK codeshare of an FZ flight already listed,EK
+50218,Multan,2024-10-31,Dubai,EK-2117,Departed,Departed,990,1007.0,EK codeshare of an FZ flight already listed,EK
+50241,Multan,2024-11-02,Dubai,EK-2103,Departed,Departed,755,754.0,EK codeshare of an FZ flight already listed,EK
+50242,Multan,2024-11-02,Dubai,EK-2117,Departed,Departed,990,1026.0,EK codeshare of an FZ flight already listed,EK
+50267,Multan,2024-11-04,Dubai,EK-2103,Departed,Departed,755,773.0,EK codeshare of an FZ flight already listed,EK
+50268,Multan,2024-11-04,Dubai,EK-2117,Departed,Departed,990,1019.0,EK codeshare of an FZ flight already listed,EK
+50278,Multan,2024-11-05,Dubai,EK-2103,Departed,Departed,755,775.0,EK codeshare of an FZ flight already listed,EK
+50279,Multan,2024-11-05,Dubai,EK-2117,Departed,Departed,990,1027.0,EK codeshare of an FZ flight already listed,EK
+50293,Multan,2024-11-06,Dubai,EK-2103,Departed,Departed,755,774.0,EK codeshare of an FZ flight already listed,EK
+50294,Multan,2024-11-06,Dubai,EK-2117,Departed,Departed,990,1032.0,EK codeshare of an FZ flight already listed,EK
+50307,Multan,2024-11-07,Dubai,EK-2103,Departed,Departed,755,779.0,EK codeshare of an FZ flight already listed,EK
+50308,Multan,2024-11-07,Dubai,EK-2117,Departed,Departed,990,1003.0,EK codeshare of an FZ flight already listed,EK
+50317,Multan,2024-11-08,Dubai,EK-2103,Departed,Departed,755,845.0,EK codeshare of an FZ flight already listed,EK
+50318,Multan,2024-11-08,Dubai,EK-2117,Departed,Departed,990,1066.0,EK codeshare of an FZ flight already listed,EK
+50332,Multan,2024-11-09,Dubai,EK-2103,Departed,Departed,755,930.0,EK codeshare of an FZ flight already listed,EK
+50333,Multan,2024-11-09,Dubai,EK-2117,Departed,Departed,990,1002.0,EK codeshare of an FZ flight already listed,EK
+50345,Multan,2024-11-10,Dubai,EK-2103,Departed,Departed,755,940.0,EK codeshare of an FZ flight already listed,EK
+50346,Multan,2024-11-10,Dubai,EK-2117,Departed,Departed,990,998.0,EK codeshare of an FZ flight already listed,EK
+50360,Multan,2024-11-11,Dubai,EK-2103,Departed,Departed,755,922.0,EK codeshare of an FZ flight already listed,EK
+50361,Multan,2024-11-11,Dubai,EK-2117,Departed,Departed,990,1008.0,EK codeshare of an FZ flight already listed,EK
+50384,Multan,2024-11-13,Dubai,EK-2103,Departed,Departed,755,907.0,EK codeshare of an FZ flight already listed,EK
+50385,Multan,2024-11-13,Dubai,EK-2117,Departed,Departed,990,1034.0,EK codeshare of an FZ flight already listed,EK
+50397,Multan,2024-11-14,Dubai,EK-2103,Departed,Departed,755,876.0,EK codeshare of an FZ flight already listed,EK
+50398,Multan,2024-11-14,Dubai,EK-2117,Departed,Departed,990,992.0,EK codeshare of an FZ flight already listed,EK
+50428,Multan,2024-11-17,Dubai,EK-2103,Departed,Departed,755,821.0,EK codeshare of an FZ flight already listed,EK
+50429,Multan,2024-11-17,Dubai,EK-2117,Departed,Departed,990,988.0,EK codeshare of an FZ flight already listed,EK
+50442,Multan,2024-11-18,Dubai,EK-2103,Departed,Departed,755,761.0,EK codeshare of an FZ flight already listed,EK
+50443,Multan,2024-11-18,Dubai,EK-2117,Departed,Departed,990,999.0,EK codeshare of an FZ flight already listed,EK
+50451,Multan,2024-11-19,Dubai,EK-2103,Departed,Departed,755,776.0,EK codeshare of an FZ flight already listed,EK
+50452,Multan,2024-11-19,Dubai,EK-2117,Departed,Departed,990,1006.0,EK codeshare of an FZ flight already listed,EK
+50464,Multan,2024-11-20,Dubai,EK-2103,Departed,Departed,755,771.0,EK codeshare of an FZ flight already listed,EK
+50465,Multan,2024-11-20,Dubai,EK-2117,Departed,Departed,990,1004.0,EK codeshare of an FZ flight already listed,EK
+50477,Multan,2024-11-21,Dubai,EK-2103,Departed,Departed,755,772.0,EK codeshare of an FZ flight already listed,EK
+50478,Multan,2024-11-21,Dubai,EK-2117,Departed,Departed,990,1008.0,EK codeshare of an FZ flight already listed,EK
+50525,Multan,2024-11-24,Dubai,EK-2117,Departed,Departed,990,1001.0,EK codeshare of an FZ flight already listed,EK
+50538,Multan,2024-11-25,Dubai,EK-2103,Departed,Departed,755,758.0,EK codeshare of an FZ flight already listed,EK
+50539,Multan,2024-11-25,Dubai,EK-2117,Departed,Departed,990,994.0,EK codeshare of an FZ flight already listed,EK
+50549,Multan,2024-11-26,Dubai,EK-2103,Departed,Departed,755,765.0,EK codeshare of an FZ flight already listed,EK
+50550,Multan,2024-11-26,Dubai,EK-2117,Departed,Departed,990,1012.0,EK codeshare of an FZ flight already listed,EK
+50563,Multan,2024-11-27,Dubai,EK-2103,Departed,Departed,755,820.0,EK codeshare of an FZ flight already listed,EK
+50564,Multan,2024-11-27,Dubai,EK-2117,Departed,Departed,990,1006.0,EK codeshare of an FZ flight already listed,EK
+50576,Multan,2024-11-28,Dubai,EK-2103,Departed,Departed,755,787.0,EK codeshare of an FZ flight already listed,EK
+50577,Multan,2024-11-28,Dubai,EK-2117,Departed,Departed,990,1005.0,EK codeshare of an FZ flight already listed,EK
+50599,Multan,2024-11-30,Dubai,EK-2103,Departed,Departed,755,763.0,EK codeshare of an FZ flight already listed,EK
+50600,Multan,2024-11-30,Dubai,EK-2117,Departed,Departed,990,999.0,EK codeshare of an FZ flight already listed,EK
+50629,Multan,2024-12-02,Dubai,EK-2103,Departed,Departed,755,771.0,EK codeshare of an FZ flight already listed,EK
+50630,Multan,2024-12-02,Dubai,EK-2117,Departed,Departed,990,985.0,EK codeshare of an FZ flight already listed,EK
+50639,Multan,2024-12-03,Dubai,EK-2103,Departed,Departed,755,757.0,EK codeshare of an FZ flight already listed,EK
+50640,Multan,2024-12-03,Dubai,EK-2117,Departed,Departed,990,1003.0,EK codeshare of an FZ flight already listed,EK
+50653,Multan,2024-12-04,Dubai,EK-2103,Departed,Departed,755,814.0,EK codeshare of an FZ flight already listed,EK
+50654,Multan,2024-12-04,Dubai,EK-2117,Departed,Departed,990,1008.0,EK codeshare of an FZ flight already listed,EK
+50666,Multan,2024-12-06,Dubai,EK-2103,Departed,Departed,755,770.0,EK codeshare of an FZ flight already listed,EK
+50667,Multan,2024-12-06,Dubai,EK-2117,Departed,Departed,990,996.0,EK codeshare of an FZ flight already listed,EK
+50681,Multan,2024-12-09,Dubai,EK-2103,Departed,Departed,755,769.0,EK codeshare of an FZ flight already listed,EK
+50682,Multan,2024-12-09,Dubai,EK-2117,Departed,Departed,990,1001.0,EK codeshare of an FZ flight already listed,EK
+50692,Multan,2024-12-11,Dubai,EK-2103,Departed,Departed,755,769.0,EK codeshare of an FZ flight already listed,EK
+50705,Multan,2024-12-12,Dubai,EK-2103,Departed,Departed,755,772.0,EK codeshare of an FZ flight already listed,EK
+50706,Multan,2024-12-12,Dubai,EK-2117,Departed,Departed,990,994.0,EK codeshare of an FZ flight already listed,EK
+50716,Multan,2024-12-13,Dubai,EK-2103,Departed,Departed,755,764.0,EK codeshare of an FZ flight already listed,EK
+50717,Multan,2024-12-13,Dubai,EK-2117,Departed,Departed,990,994.0,EK codeshare of an FZ flight already listed,EK
+50731,Multan,2024-12-14,Dubai,EK-2103,Departed,Departed,755,769.0,EK codeshare of an FZ flight already listed,EK
+50732,Multan,2024-12-14,Dubai,EK-2117,Departed,Departed,990,994.0,EK codeshare of an FZ flight already listed,EK
+50744,Multan,2024-12-15,Dubai,EK-2103,Departed,Departed,755,758.0,EK codeshare of an FZ flight already listed,EK
+50759,Multan,2024-12-16,Dubai,EK-2103,Departed,Departed,755,758.0,EK codeshare of an FZ flight already listed,EK
+50760,Multan,2024-12-16,Dubai,EK-2117,Departed,Departed,990,991.0,EK codeshare of an FZ flight already listed,EK
+50771,Multan,2024-12-17,Dubai,EK-2103,Departed,Departed,755,756.0,EK codeshare of an FZ flight already listed,EK
+50772,Multan,2024-12-17,Dubai,EK-2117,Departed,Departed,990,1003.0,EK codeshare of an FZ flight already listed,EK
+50784,Multan,2024-12-18,Dubai,EK-2103,Departed,Departed,755,753.0,EK codeshare of an FZ flight already listed,EK
+50785,Multan,2024-12-18,Dubai,EK-2117,Departed,Departed,990,1009.0,EK codeshare of an FZ flight already listed,EK
+50797,Multan,2024-12-19,Dubai,EK-2103,Departed,Departed,755,765.0,EK codeshare of an FZ flight already listed,EK
+50798,Multan,2024-12-19,Dubai,EK-2117,Departed,Departed,990,1061.0,EK codeshare of an FZ flight already listed,EK
+50832,Multan,2024-12-22,Dubai,EK-2103,Departed,Departed,755,779.0,EK codeshare of an FZ flight already listed,EK
+50833,Multan,2024-12-22,Dubai,EK-2117,Departed,Departed,990,983.0,EK codeshare of an FZ flight already listed,EK
+50848,Multan,2024-12-23,Dubai,EK-2103,Departed,Departed,755,754.0,EK codeshare of an FZ flight already listed,EK
+50849,Multan,2024-12-23,Dubai,EK-2117,Departed,Departed,990,1050.0,EK codeshare of an FZ flight already listed,EK
+50860,Multan,2024-12-24,Dubai,EK-2103,Departed,Departed,755,768.0,EK codeshare of an FZ flight already listed,EK
+50861,Multan,2024-12-24,Dubai,EK-2117,Departed,Departed,990,1012.0,EK codeshare of an FZ flight already listed,EK
+50872,Multan,2024-12-25,Dubai,EK-2103,Departed,Departed,755,792.0,EK codeshare of an FZ flight already listed,EK
+50873,Multan,2024-12-25,Dubai,EK-2117,Departed,Departed,990,1032.0,EK codeshare of an FZ flight already listed,EK
+50895,Multan,2024-12-27,Dubai,EK-2103,Departed,Departed,755,763.0,EK codeshare of an FZ flight already listed,EK
+50896,Multan,2024-12-27,Dubai,EK-2117,Departed,Departed,990,995.0,EK codeshare of an FZ flight already listed,EK
+50910,Multan,2024-12-28,Dubai,EK-2103,Departed,Departed,755,773.0,EK codeshare of an FZ flight already listed,EK
+50911,Multan,2024-12-28,Dubai,EK-2117,Departed,Departed,990,1018.0,EK codeshare of an FZ flight already listed,EK
+50923,Multan,2024-12-29,Dubai,EK-2103,Departed,Departed,755,790.0,EK codeshare of an FZ flight already listed,EK
+50924,Multan,2024-12-29,Dubai,EK-2117,Departed,Departed,990,1015.0,EK codeshare of an FZ flight already listed,EK
+50939,Multan,2024-12-30,Dubai,EK-2103,Departed,Departed,755,1111.0,EK codeshare of an FZ flight already listed,EK
+50940,Multan,2024-12-30,Dubai,EK-2117,Departed,Departed,990,1033.0,EK codeshare of an FZ flight already listed,EK
+50961,Multan,2025-01-01,Dubai,EK-2103,Departed,Departed,755,841.0,EK codeshare of an FZ flight already listed,EK
+50962,Multan,2025-01-01,Dubai,EK-2117,Departed,Departed,990,1003.0,EK codeshare of an FZ flight already listed,EK
+51000,Multan,2025-01-05,Dubai,EK-2103,Departed,Departed,755,760.0,EK codeshare of an FZ flight already listed,EK
+51001,Multan,2025-01-05,Dubai,EK-2117,Departed,Departed,990,1001.0,EK codeshare of an FZ flight already listed,EK
+51012,Multan,2025-01-06,Dubai,EK-2103,Departed,Departed,755,797.0,EK codeshare of an FZ flight already listed,EK
+51013,Multan,2025-01-06,Dubai,EK-2117,Departed,Departed,990,993.0,EK codeshare of an FZ flight already listed,EK
+51022,Multan,2025-01-07,Dubai,EK-2103,Departed,Departed,755,800.0,EK codeshare of an FZ flight already listed,EK
+51023,Multan,2025-01-07,Dubai,EK-2117,Departed,Departed,990,1005.0,EK codeshare of an FZ flight already listed,EK
+51034,Multan,2025-01-08,Dubai,EK-2103,Departed,Departed,755,807.0,EK codeshare of an FZ flight already listed,EK
+51035,Multan,2025-01-08,Dubai,EK-2117,Departed,Departed,990,1006.0,EK codeshare of an FZ flight already listed,EK
+51046,Multan,2025-01-09,Dubai,EK-2103,Departed,Departed,755,789.0,EK codeshare of an FZ flight already listed,EK
+51047,Multan,2025-01-09,Dubai,EK-2117,Departed,Departed,990,1016.0,EK codeshare of an FZ flight already listed,EK
+51075,Multan,2025-01-12,Dubai,EK-2103,Departed,Departed,755,814.0,EK codeshare of an FZ flight already listed,EK
+51076,Multan,2025-01-12,Dubai,EK-2117,Departed,Departed,990,1012.0,EK codeshare of an FZ flight already listed,EK
+51090,Multan,2025-01-13,Dubai,EK-2103,Departed,Departed,755,824.0,EK codeshare of an FZ flight already listed,EK
+51091,Multan,2025-01-13,Dubai,EK-2117,Departed,Departed,990,1056.0,EK codeshare of an FZ flight already listed,EK
+51101,Multan,2025-01-14,Dubai,EK-2103,Departed,Departed,755,852.0,EK codeshare of an FZ flight already listed,EK
+51102,Multan,2025-01-14,Dubai,EK-2117,Departed,Departed,990,1009.0,EK codeshare of an FZ flight already listed,EK
+51113,Multan,2025-01-15,Dubai,EK-2103,Departed,Departed,755,807.0,EK codeshare of an FZ flight already listed,EK
+51114,Multan,2025-01-15,Dubai,EK-2117,Departed,Departed,990,943.0,EK codeshare of an FZ flight already listed,EK
+51125,Multan,2025-01-16,Dubai,EK-2103,Departed,Departed,755,802.0,EK codeshare of an FZ flight already listed,EK
+51126,Multan,2025-01-16,Dubai,EK-2117,Departed,Departed,990,986.0,EK codeshare of an FZ flight already listed,EK
+51158,Multan,2025-01-19,Dubai,EK-2103,Departed,Departed,755,745.0,EK codeshare of an FZ flight already listed,EK
+51159,Multan,2025-01-19,Dubai,EK-2117,Departed,Departed,990,1022.0,EK codeshare of an FZ flight already listed,EK
+51196,Multan,2025-01-22,Dubai,EK-2103,Departed,Departed,755,759.0,EK codeshare of an FZ flight already listed,EK
+51197,Multan,2025-01-22,Dubai,EK-2117,Departed,Departed,990,1002.0,EK codeshare of an FZ flight already listed,EK
+51209,Multan,2025-01-23,Dubai,EK-2103,Departed,Departed,755,760.0,EK codeshare of an FZ flight already listed,EK
+51210,Multan,2025-01-23,Dubai,EK-2117,Departed,Departed,990,996.0,EK codeshare of an FZ flight already listed,EK
+51256,Multan,2025-01-27,Dubai,EK-2103,Departed,Departed,755,783.0,EK codeshare of an FZ flight already listed,EK
+51257,Multan,2025-01-27,Dubai,EK-2117,Departed,Departed,990,997.0,EK codeshare of an FZ flight already listed,EK
+51269,Multan,2025-01-28,Dubai,EK-2103,Departed,Departed,755,770.0,EK codeshare of an FZ flight already listed,EK
+51270,Multan,2025-01-28,Dubai,EK-2117,Departed,Departed,990,990.0,EK codeshare of an FZ flight already listed,EK
+51284,Multan,2025-01-29,Dubai,EK-2103,Departed,Departed,755,754.0,EK codeshare of an FZ flight already listed,EK
+51285,Multan,2025-01-29,Dubai,EK-2117,Departed,Departed,990,1001.0,EK codeshare of an FZ flight already listed,EK
+51297,Multan,2025-01-30,Dubai,EK-2103,Departed,Departed,755,769.0,EK codeshare of an FZ flight already listed,EK
+51298,Multan,2025-01-30,Dubai,EK-2117,Departed,Departed,990,1026.0,EK codeshare of an FZ flight already listed,EK
+51307,Multan,2025-01-31,Dubai,EK-2103,Departed,Departed,755,791.0,EK codeshare of an FZ flight already listed,EK
+51308,Multan,2025-01-31,Dubai,EK-2117,Departed,Departed,990,998.0,EK codeshare of an FZ flight already listed,EK
+51332,Multan,2025-02-02,Dubai,EK-2103,Departed,Departed,755,751.0,EK codeshare of an FZ flight already listed,EK
+51333,Multan,2025-02-02,Dubai,EK-2117,Departed,Departed,990,984.0,EK codeshare of an FZ flight already listed,EK
+51347,Multan,2025-02-03,Dubai,EK-2103,Departed,Departed,755,767.0,EK codeshare of an FZ flight already listed,EK
+51348,Multan,2025-02-03,Dubai,EK-2117,Departed,Departed,990,1004.0,EK codeshare of an FZ flight already listed,EK
+51359,Multan,2025-02-04,Dubai,EK-2103,Departed,Departed,755,800.0,EK codeshare of an FZ flight already listed,EK
+51360,Multan,2025-02-04,Dubai,EK-2117,Departed,Departed,990,1009.0,EK codeshare of an FZ flight already listed,EK
+51373,Multan,2025-02-05,Dubai,EK-2103,Departed,Departed,755,780.0,EK codeshare of an FZ flight already listed,EK
+51374,Multan,2025-02-05,Dubai,EK-2117,Departed,Departed,990,1004.0,EK codeshare of an FZ flight already listed,EK
+51386,Multan,2025-02-06,Dubai,EK-2103,Departed,Departed,755,819.0,EK codeshare of an FZ flight already listed,EK
+51387,Multan,2025-02-06,Dubai,EK-2117,Departed,Departed,990,947.0,EK codeshare of an FZ flight already listed,EK
+51397,Multan,2025-02-07,Dubai,EK-2103,Departed,Departed,755,787.0,EK codeshare of an FZ flight already listed,EK
+51398,Multan,2025-02-07,Dubai,EK-2117,Departed,Departed,990,1025.0,EK codeshare of an FZ flight already listed,EK
+51409,Multan,2025-02-08,Dubai,EK-2103,Departed,Departed,755,757.0,EK codeshare of an FZ flight already listed,EK
+51410,Multan,2025-02-08,Dubai,EK-2117,Departed,Departed,990,999.0,EK codeshare of an FZ flight already listed,EK
+51425,Multan,2025-02-09,Dubai,EK-2103,Departed,Departed,755,769.0,EK codeshare of an FZ flight already listed,EK
+51426,Multan,2025-02-09,Dubai,EK-2117,Departed,Departed,990,997.0,EK codeshare of an FZ flight already listed,EK
+51441,Multan,2025-02-10,Dubai,EK-2103,Departed,Departed,755,788.0,EK codeshare of an FZ flight already listed,EK
+51442,Multan,2025-02-10,Dubai,EK-2117,Departed,Departed,990,1012.0,EK codeshare of an FZ flight already listed,EK
+51453,Multan,2025-02-11,Dubai,EK-2103,Departed,Departed,755,762.0,EK codeshare of an FZ flight already listed,EK
+51454,Multan,2025-02-11,Dubai,EK-2117,Departed,Departed,990,995.0,EK codeshare of an FZ flight already listed,EK
+51467,Multan,2025-02-12,Dubai,EK-2103,Departed,Departed,755,789.0,EK codeshare of an FZ flight already listed,EK
+51468,Multan,2025-02-12,Dubai,EK-2117,Departed,Departed,990,1000.0,EK codeshare of an FZ flight already listed,EK
+51481,Multan,2025-02-13,Dubai,EK-2103,Departed,Departed,755,763.0,EK codeshare of an FZ flight already listed,EK
+51482,Multan,2025-02-13,Dubai,EK-2117,Departed,Departed,990,1051.0,EK codeshare of an FZ flight already listed,EK
+51492,Multan,2025-02-14,Dubai,EK-2103,Departed,Departed,755,767.0,EK codeshare of an FZ flight already listed,EK
+51493,Multan,2025-02-14,Dubai,EK-2117,Departed,Departed,990,1002.0,EK codeshare of an FZ flight already listed,EK
+51506,Multan,2025-02-15,Dubai,EK-2103,Departed,Departed,755,898.0,EK codeshare of an FZ flight already listed,EK
+51507,Multan,2025-02-15,Dubai,EK-2117,Departed,Departed,990,999.0,EK codeshare of an FZ flight already listed,EK
+51521,Multan,2025-02-16,Dubai,EK-2103,Departed,Departed,755,765.0,EK codeshare of an FZ flight already listed,EK
+51522,Multan,2025-02-16,Dubai,EK-2117,Departed,Departed,990,1003.0,EK codeshare of an FZ flight already listed,EK
+51535,Multan,2025-02-17,Dubai,EK-2103,Departed,Departed,755,780.0,EK codeshare of an FZ flight already listed,EK
+51536,Multan,2025-02-17,Dubai,EK-2117,Departed,Departed,990,987.0,EK codeshare of an FZ flight already listed,EK
+51548,Multan,2025-02-19,Dubai,EK-2103,Departed,Departed,755,757.0,EK codeshare of an FZ flight already listed,EK
+51549,Multan,2025-02-19,Dubai,EK-2117,Departed,Departed,990,1003.0,EK codeshare of an FZ flight already listed,EK
+51563,Multan,2025-02-20,Dubai,EK-2103,Departed,Departed,755,769.0,EK codeshare of an FZ flight already listed,EK
+51564,Multan,2025-02-20,Dubai,EK-2117,Departed,Departed,990,1004.0,EK codeshare of an FZ flight already listed,EK
+51573,Multan,2025-02-21,Dubai,EK-2103,Departed,Departed,755,798.0,EK codeshare of an FZ flight already listed,EK
+51574,Multan,2025-02-21,Dubai,EK-2117,Departed,Departed,990,1011.0,EK codeshare of an FZ flight already listed,EK
+51587,Multan,2025-02-22,Dubai,EK-2103,Departed,Departed,755,779.0,EK codeshare of an FZ flight already listed,EK
+51588,Multan,2025-02-22,Dubai,EK-2117,Departed,Departed,990,987.0,EK codeshare of an FZ flight already listed,EK
+51613,Multan,2025-02-24,Dubai,EK-2103,Departed,Departed,755,764.0,EK codeshare of an FZ flight already listed,EK
+51614,Multan,2025-02-24,Dubai,EK-2117,Departed,Departed,990,990.0,EK codeshare of an FZ flight already listed,EK
+51624,Multan,2025-02-25,Dubai,EK-2103,Departed,Departed,755,763.0,EK codeshare of an FZ flight already listed,EK
+51625,Multan,2025-02-25,Dubai,EK-2117,Departed,Departed,990,1009.0,EK codeshare of an FZ flight already listed,EK
+51639,Multan,2025-02-26,Dubai,EK-2103,Departed,Departed,755,758.0,EK codeshare of an FZ flight already listed,EK
+51640,Multan,2025-02-26,Dubai,EK-2117,Departed,Departed,990,1000.0,EK codeshare of an FZ flight already listed,EK
+51652,Multan,2025-02-27,Dubai,EK-2103,Departed,Departed,755,785.0,EK codeshare of an FZ flight already listed,EK
+51653,Multan,2025-02-27,Dubai,EK-2117,Departed,Departed,990,1005.0,EK codeshare of an FZ flight already listed,EK
+51662,Multan,2025-02-28,Dubai,EK-2103,Departed,Departed,755,767.0,EK codeshare of an FZ flight already listed,EK
+51663,Multan,2025-02-28,Dubai,EK-2117,Departed,Departed,990,995.0,EK codeshare of an FZ flight already listed,EK
+51676,Multan,2025-03-01,Dubai,EK-2103,Departed,Departed,755,771.0,EK codeshare of an FZ flight already listed,EK
+51677,Multan,2025-03-01,Dubai,EK-2117,Departed,Departed,990,1004.0,EK codeshare of an FZ flight already listed,EK
+51691,Multan,2025-03-02,Dubai,EK-2103,Departed,Departed,755,768.0,EK codeshare of an FZ flight already listed,EK
+51692,Multan,2025-03-02,Dubai,EK-2117,Departed,Departed,990,996.0,EK codeshare of an FZ flight already listed,EK
+51705,Multan,2025-03-03,Dubai,EK-2103,Departed,Departed,755,770.0,EK codeshare of an FZ flight already listed,EK
+51706,Multan,2025-03-03,Dubai,EK-2117,Departed,Departed,990,992.0,EK codeshare of an FZ flight already listed,EK
+51729,Multan,2025-03-05,Dubai,EK-2103,Departed,Departed,755,784.0,EK codeshare of an FZ flight already listed,EK
+51730,Multan,2025-03-05,Dubai,EK-2117,Departed,Departed,990,1001.0,EK codeshare of an FZ flight already listed,EK
+51742,Multan,2025-03-07,Dubai,EK-2103,Departed,Departed,755,771.0,EK codeshare of an FZ flight already listed,EK
+51743,Multan,2025-03-07,Dubai,EK-2117,Departed,Departed,990,991.0,EK codeshare of an FZ flight already listed,EK
+51756,Multan,2025-03-08,Dubai,EK-2103,Departed,Departed,755,763.0,EK codeshare of an FZ flight already listed,EK
+51757,Multan,2025-03-08,Dubai,EK-2117,Departed,Departed,990,999.0,EK codeshare of an FZ flight already listed,EK
+51770,Multan,2025-03-09,Dubai,EK-2103,Departed,Departed,755,763.0,EK codeshare of an FZ flight already listed,EK
+51771,Multan,2025-03-09,Dubai,EK-2117,Departed,Departed,990,989.0,EK codeshare of an FZ flight already listed,EK
+51806,Multan,2025-03-12,Dubai,EK-2103,Departed,Departed,755,760.0,EK codeshare of an FZ flight already listed,EK
+52403,Multan,2025-05-08,Dubai,EK-2011,Cancelled,Cancelled,1010,,EK codeshare of an FZ flight already listed,EK
+52404,Multan,2025-05-08,Dubai,EK-2103,Departed,Departed,680,816.0,EK codeshare of an FZ flight already listed,EK
+52405,Multan,2025-05-08,Dubai,EK-2117,Departed,Departed,165,175.0,EK codeshare of an FZ flight already listed,EK
+52416,Multan,2025-05-09,Dubai,EK-2103,Cancelled,Cancelled,680,,EK codeshare of an FZ flight already listed,EK
+52417,Multan,2025-05-09,Dubai,EK-2117,Cancelled,Cancelled,165,,EK codeshare of an FZ flight already listed,EK
+52436,Multan,2025-05-11,Dubai,EK-2103,Departed,Departed,680,676.0,EK codeshare of an FZ flight already listed,EK
+52437,Multan,2025-05-11,Dubai,EK-2117,Cancelled,Cancelled,165,,EK codeshare of an FZ flight already listed,EK
+52447,Multan,2025-05-12,Dubai,EK-2011,Departed,Departed,1010,997.0,EK codeshare of an FZ flight already listed,EK
+52448,Multan,2025-05-12,Dubai,EK-2103,Departed,Departed,680,668.0,EK codeshare of an FZ flight already listed,EK
+52449,Multan,2025-05-12,Dubai,EK-2117,Departed,Departed,165,165.0,EK codeshare of an FZ flight already listed,EK
+52458,Multan,2025-05-13,Dubai,EK-2103,Departed,Departed,680,687.0,EK codeshare of an FZ flight already listed,EK
+52459,Multan,2025-05-13,Dubai,EK-2117,Departed,Departed,165,168.0,EK codeshare of an FZ flight already listed,EK
+52471,Multan,2025-05-14,Dubai,EK-2011,Departed,Departed,1010,1025.0,EK codeshare of an FZ flight already listed,EK
+52472,Multan,2025-05-14,Dubai,EK-2103,Departed,Departed,680,722.0,EK codeshare of an FZ flight already listed,EK
+52473,Multan,2025-05-14,Dubai,EK-2117,Departed,Departed,165,169.0,EK codeshare of an FZ flight already listed,EK
+52482,Multan,2025-05-15,Dubai,EK-2011,Departed,Departed,1010,1021.0,EK codeshare of an FZ flight already listed,EK
+52483,Multan,2025-05-15,Dubai,EK-2103,Departed,Departed,680,679.0,EK codeshare of an FZ flight already listed,EK
+52484,Multan,2025-05-15,Dubai,EK-2117,Departed,Departed,165,219.0,EK codeshare of an FZ flight already listed,EK
+52493,Multan,2025-05-16,Dubai,EK-2103,Departed,Departed,680,682.0,EK codeshare of an FZ flight already listed,EK
+52503,Multan,2025-05-17,Dubai,EK-2011,Departed,Departed,1010,1009.0,EK codeshare of an FZ flight already listed,EK
+52504,Multan,2025-05-17,Dubai,EK-2103,Departed,Departed,680,669.0,EK codeshare of an FZ flight already listed,EK
+52505,Multan,2025-05-17,Dubai,EK-2117,Departed,Departed,165,231.0,EK codeshare of an FZ flight already listed,EK
+52517,Multan,2025-05-18,Dubai,EK-2103,Departed,Departed,680,713.0,EK codeshare of an FZ flight already listed,EK
+52518,Multan,2025-05-18,Dubai,EK-2117,Departed,Departed,165,191.0,EK codeshare of an FZ flight already listed,EK
+52530,Multan,2025-05-19,Dubai,EK-2011,Departed,Departed,1010,1028.0,EK codeshare of an FZ flight already listed,EK
+52531,Multan,2025-05-19,Dubai,EK-2103,Departed,Departed,680,675.0,EK codeshare of an FZ flight already listed,EK
+52532,Multan,2025-05-19,Dubai,EK-2117,Departed,Departed,165,165.0,EK codeshare of an FZ flight already listed,EK
+52541,Multan,2025-05-20,Dubai,EK-2103,Departed,Departed,680,692.0,EK codeshare of an FZ flight already listed,EK
+52542,Multan,2025-05-20,Dubai,EK-2117,Departed,Departed,165,165.0,EK codeshare of an FZ flight already listed,EK
+52554,Multan,2025-05-21,Dubai,EK-2011,Departed,Departed,1010,1017.0,EK codeshare of an FZ flight already listed,EK
+52555,Multan,2025-05-21,Dubai,EK-2103,Departed,Departed,680,690.0,EK codeshare of an FZ flight already listed,EK
+52556,Multan,2025-05-21,Dubai,EK-2117,Departed,Departed,165,172.0,EK codeshare of an FZ flight already listed,EK
+52594,Multan,2025-05-25,Dubai,EK-2103,Departed,Departed,680,672.0,EK codeshare of an FZ flight already listed,EK
+52595,Multan,2025-05-25,Dubai,EK-2117,Departed,Departed,165,163.0,EK codeshare of an FZ flight already listed,EK
+52608,Multan,2025-05-26,Dubai,EK-2011,Departed,Departed,1010,1020.0,EK codeshare of an FZ flight already listed,EK
+52609,Multan,2025-05-26,Dubai,EK-2103,Departed,Departed,680,667.0,EK codeshare of an FZ flight already listed,EK
+52610,Multan,2025-05-26,Dubai,EK-2117,Departed,Departed,165,158.0,EK codeshare of an FZ flight already listed,EK
+52619,Multan,2025-05-27,Dubai,EK-2103,Departed,Departed,680,692.0,EK codeshare of an FZ flight already listed,EK
+52620,Multan,2025-05-27,Dubai,EK-2117,Departed,Departed,165,169.0,EK codeshare of an FZ flight already listed,EK
+52633,Multan,2025-05-28,Dubai,EK-2011,Departed,Departed,1010,1014.0,EK codeshare of an FZ flight already listed,EK
+52634,Multan,2025-05-28,Dubai,EK-2103,Departed,Departed,680,689.0,EK codeshare of an FZ flight already listed,EK
+52635,Multan,2025-05-28,Dubai,EK-2117,Departed,Departed,165,201.0,EK codeshare of an FZ flight already listed,EK
+52644,Multan,2025-05-29,Dubai,EK-2011,Departed,Departed,1010,1020.0,EK codeshare of an FZ flight already listed,EK
+52645,Multan,2025-05-29,Dubai,EK-2103,Departed,Departed,680,693.0,EK codeshare of an FZ flight already listed,EK
+52646,Multan,2025-05-29,Dubai,EK-2117,Departed,Departed,165,174.0,EK codeshare of an FZ flight already listed,EK
+52657,Multan,2025-05-30,Dubai,EK-2103,Departed,Departed,680,687.0,EK codeshare of an FZ flight already listed,EK
+52658,Multan,2025-05-30,Dubai,EK-2117,Departed,Departed,165,163.0,EK codeshare of an FZ flight already listed,EK
+52666,Multan,2025-05-31,Dubai,EK-2011,Departed,Departed,1010,1018.0,EK codeshare of an FZ flight already listed,EK
+52667,Multan,2025-05-31,Dubai,EK-2103,Departed,Departed,680,665.0,EK codeshare of an FZ flight already listed,EK
+52668,Multan,2025-05-31,Dubai,EK-2117,Departed,Departed,165,155.0,EK codeshare of an FZ flight already listed,EK
+52680,Multan,2025-06-01,Dubai,EK-2103,Departed,Departed,680,692.0,EK codeshare of an FZ flight already listed,EK
+52681,Multan,2025-06-01,Dubai,EK-2117,Departed,Departed,165,167.0,EK codeshare of an FZ flight already listed,EK
+52692,Multan,2025-06-02,Dubai,EK-2011,Cancelled,Cancelled,1010,,EK codeshare of an FZ flight already listed,EK
+52693,Multan,2025-06-02,Dubai,EK-2103,Departed,Departed,680,673.0,EK codeshare of an FZ flight already listed,EK
+52694,Multan,2025-06-02,Dubai,EK-2117,Departed,Departed,165,160.0,EK codeshare of an FZ flight already listed,EK
+52704,Multan,2025-06-03,Dubai,EK-2103,Departed,Departed,680,677.0,EK codeshare of an FZ flight already listed,EK
+52705,Multan,2025-06-03,Dubai,EK-2117,Departed,Departed,165,169.0,EK codeshare of an FZ flight already listed,EK
+52719,Multan,2025-06-04,Dubai,EK-2117,Departed,Departed,165,,EK codeshare of an FZ flight already listed,EK
+52721,Multan,2025-06-04,Dubai,EK-2103,Departed,Departed,680,686.0,EK codeshare of an FZ flight already listed,EK
+52730,Multan,2025-06-04,Dubai,EK-2011,Cancelled,Cancelled,1010,,EK codeshare of an FZ flight already listed,EK
+52780,Multan,2025-06-10,Dubai,EK-2117,Departed,Departed,165,169.0,EK codeshare of an FZ flight already listed,EK
+52784,Multan,2025-06-10,Dubai,EK-2103,Departed,Departed,680,677.0,EK codeshare of an FZ flight already listed,EK
+52792,Multan,2025-06-11,Dubai,EK-2117,Departed,Departed,165,175.0,EK codeshare of an FZ flight already listed,EK
+52795,Multan,2025-06-11,Dubai,EK-2103,Departed,Departed,680,675.0,EK codeshare of an FZ flight already listed,EK
+52802,Multan,2025-06-11,Dubai,EK-2011,Cancelled,Cancelled,1010,,EK codeshare of an FZ flight already listed,EK
+52806,Multan,2025-06-12,Dubai,EK-2117,Cancelled,Cancelled,165,,EK codeshare of an FZ flight already listed,EK
+52809,Multan,2025-06-12,Dubai,EK-2103,Departed,Departed,680,706.0,EK codeshare of an FZ flight already listed,EK
+52815,Multan,2025-06-12,Dubai,EK-2011,Cancelled,Cancelled,1010,,EK codeshare of an FZ flight already listed,EK
+52819,Multan,2025-06-13,Dubai,EK-2117,Departed,Departed,165,200.0,EK codeshare of an FZ flight already listed,EK
+52821,Multan,2025-06-13,Dubai,EK-2103,Departed,Departed,680,704.0,EK codeshare of an FZ flight already listed,EK
+52842,Multan,2025-06-15,Dubai,EK-2117,Departed,Departed,165,264.0,EK codeshare of an FZ flight already listed,EK
+52845,Multan,2025-06-15,Dubai,EK-2103,Departed,Departed,680,778.0,EK codeshare of an FZ flight already listed,EK
+52855,Multan,2025-06-16,Dubai,EK-2117,Departed,Departed,165,355.0,EK codeshare of an FZ flight already listed,EK
+52857,Multan,2025-06-16,Dubai,EK-2103,Departed,Departed,680,785.0,EK codeshare of an FZ flight already listed,EK
+52862,Multan,2025-06-16,Dubai,EK-2011,Cancelled,Cancelled,1010,,EK codeshare of an FZ flight already listed,EK
+52866,Multan,2025-06-17,Dubai,EK-2117,Departed,Departed,165,484.0,EK codeshare of an FZ flight already listed,EK
+52869,Multan,2025-06-17,Dubai,EK-2103,Departed,Departed,680,687.0,EK codeshare of an FZ flight already listed,EK
+52879,Multan,2025-06-18,Dubai,EK-2117,Departed,Departed,165,211.0,EK codeshare of an FZ flight already listed,EK
+52882,Multan,2025-06-18,Dubai,EK-2103,Departed,Departed,680,706.0,EK codeshare of an FZ flight already listed,EK
+52889,Multan,2025-06-18,Dubai,EK-2011,Cancelled,Cancelled,1010,,EK codeshare of an FZ flight already listed,EK
+52891,Multan,2025-06-19,Dubai,EK-2117,Departed,Departed,165,190.0,EK codeshare of an FZ flight already listed,EK
+52895,Multan,2025-06-19,Dubai,EK-2103,Departed,Departed,680,812.0,EK codeshare of an FZ flight already listed,EK
+52902,Multan,2025-06-19,Dubai,EK-2011,Cancelled,Cancelled,1010,,EK codeshare of an FZ flight already listed,EK
+52906,Multan,2025-06-20,Dubai,EK-2117,Departed,Departed,165,199.0,EK codeshare of an FZ flight already listed,EK
+52908,Multan,2025-06-20,Dubai,EK-2103,Departed,Departed,680,702.0,EK codeshare of an FZ flight already listed,EK
+52929,Multan,2025-06-22,Dubai,EK-2117,Departed,Departed,165,179.0,EK codeshare of an FZ flight already listed,EK
+52931,Multan,2025-06-22,Dubai,EK-2103,Departed,Departed,680,684.0,EK codeshare of an FZ flight already listed,EK
+52940,Multan,2025-06-23,Dubai,EK-2117,Departed,Departed,285,296.0,EK codeshare of an FZ flight already listed,EK
+52942,Multan,2025-06-23,Dubai,EK-2103,Departed,Departed,680,690.0,EK codeshare of an FZ flight already listed,EK
+52947,Multan,2025-06-23,Dubai,EK-2011,Cancelled,Cancelled,1010,,EK codeshare of an FZ flight already listed,EK
+52952,Multan,2025-06-24,Dubai,EK-2117,Departed,Departed,165,237.0,EK codeshare of an FZ flight already listed,EK
+52956,Multan,2025-06-24,Dubai,EK-2103,Departed,Departed,680,697.0,EK codeshare of an FZ flight already listed,EK
+52963,Multan,2025-06-25,Dubai,EK-2117,Departed,Departed,165,201.0,EK codeshare of an FZ flight already listed,EK
+52965,Multan,2025-06-25,Dubai,EK-2103,Departed,Departed,680,690.0,EK codeshare of an FZ flight already listed,EK
+52972,Multan,2025-06-25,Dubai,EK-2011,Cancelled,Cancelled,1010,,EK codeshare of an FZ flight already listed,EK
+52973,Multan,2025-06-26,Dubai,EK-2116,Cancelled,Cancelled,105,,EK codeshare of an FZ flight already listed,EK
+52980,Multan,2025-06-26,Dubai,EK-2102,Cancelled,Cancelled,620,,EK codeshare of an FZ flight already listed,EK
+52986,Multan,2025-06-26,Dubai,EK-2010,Cancelled,Cancelled,950,,EK codeshare of an FZ flight already listed,EK
+52991,Multan,2025-06-27,Dubai,EK-2117,Departed,Departed,165,182.0,EK codeshare of an FZ flight already listed,EK
+52993,Multan,2025-06-27,Dubai,EK-2103,Departed,Departed,680,683.0,EK codeshare of an FZ flight already listed,EK
+53001,Multan,2025-06-28,Dubai,EK-2117,Departed,Departed,165,206.0,EK codeshare of an FZ flight already listed,EK
+53006,Multan,2025-06-28,Dubai,EK-2103,Departed,Departed,680,689.0,EK codeshare of an FZ flight already listed,EK
+53012,Multan,2025-06-28,Dubai,EK-2011,Cancelled,Cancelled,1010,,EK codeshare of an FZ flight already listed,EK
+53019,Multan,2025-06-29,Dubai,EK-2117,Departed,Departed,165,160.0,EK codeshare of an FZ flight already listed,EK
+53021,Multan,2025-06-29,Dubai,EK-2103,Departed,Departed,680,692.0,EK codeshare of an FZ flight already listed,EK
+1558,Lahore,2024-05-09,Karachi,PK-305,Cancelled,Cancelled,1140,,second listing of a retimed flight (merged),PK
+1610,Lahore,2024-05-10,Quetta,PK-322,Cancelled,Cancelled,390,,second listing of a retimed flight (merged),PK
+2201,Lahore,2024-05-25,Jeddah,PK-739,Cancelled,Cancelled,1245,,second listing of a retimed flight (merged),PK
+2577,Lahore,2024-06-04,Karachi,9P-843,Departed,Departed,1200,1200.0,second listing of a retimed flight (merged),9P
+2653,Lahore,2024-06-06,Karachi,9P-843,CANCELLED,Cancelled,900,,second listing of a retimed flight (merged),9P
+3572,Lahore,2024-06-29,Skardu,PK-453,Cancelled,Cancelled,405,,second listing of a retimed flight (merged),PK
+3732,Lahore,2024-07-03,Muscat,PF-732,Cancelled,Cancelled,1295,,second listing of a retimed flight (merged),PF
+3759,Lahore,2024-07-04,Jeddah,SV-739,Cancelled,Cancelled,170,,second listing of a retimed flight (merged),SV
+4205,Lahore,2024-07-15,Medina,PK-715,Cancelled,Cancelled,430,,second listing of a retimed flight (merged),PK
+8576,Lahore,2024-11-03,Karachi,PK-305,Cancelled,Cancelled,1245,,second listing of a retimed flight (merged),PK
+10403,Lahore,2024-12-20,Karachi,PK-303,Cancelled,Cancelled,720,,second listing of a retimed flight (merged),PK
+11039,Lahore,2025-01-03,Riyadh,SV-737,Cancelled,Cancelled,1250,,second listing of a retimed flight (merged),SV
+11714,Lahore,2025-01-18,Jeddah,SV-735,Cancelled,Cancelled,700,,second listing of a retimed flight (merged),SV
+14190,Lahore,2025-03-19,Karachi,PK-305,Cancelled,Cancelled,1020,,second listing of a retimed flight (merged),PK
+14267,Lahore,2025-03-21,Jeddah,SV-739,Cancelled,Cancelled,110,,second listing of a retimed flight (merged),SV
+14275,Lahore,2025-03-21,Karachi,PK-303,Cancelled,Cancelled,660,,second listing of a retimed flight (merged),PK
+14408,Lahore,2025-03-24,Quetta,PK-322,Cancelled,Cancelled,1020,,second listing of a retimed flight (merged),PK
+14620,Lahore,2025-03-30,Kuala Lumpur,PK-898,Cancelled,Cancelled,100,,second listing of a retimed flight (merged),PK
+14846,Lahore,2025-04-04,Muscat,PF-732,Cancelled,Cancelled,640,,second listing of a retimed flight (merged),PF
+14856,Lahore,2025-04-04,Sharjah,9P-500,Cancelled,Cancelled,1230,,second listing of a retimed flight (merged),9P
+14883,Lahore,2025-04-05,Karachi,9P-841,Cancelled,Cancelled,510,,second listing of a retimed flight (merged),9P
+14900,Lahore,2025-04-05,Sharjah,9P-502,Cancelled,Cancelled,1240,,second listing of a retimed flight (merged),9P
+14912,Lahore,2025-04-06,Dammam,PF-742,Cancelled,Cancelled,1235,,second listing of a retimed flight (merged),PF
+14928,Lahore,2025-04-06,Jeddah,SV-739,Cancelled,Cancelled,170,,second listing of a retimed flight (merged),SV
+14941,Lahore,2025-04-06,Karachi,PK-307,Cancelled,Cancelled,1435,,second listing of a retimed flight (merged),PK
+14948,Lahore,2025-04-06,Quetta,PK-322,Departed,Departed,660,660.0,second listing of a retimed flight (merged),PK
+14984,Lahore,2025-04-07,Karachi,9P-847,Cancelled,Cancelled,1110,,second listing of a retimed flight (merged),9P
+15070,Lahore,2025-04-09,Jeddah,PK-959,Cancelled,Cancelled,495,,second listing of a retimed flight (merged),PK
+15091,Lahore,2025-04-09,Riyadh,SV-737,Cancelled,Cancelled,1250,,second listing of a retimed flight (merged),SV
+15129,Lahore,2025-04-10,Karachi,PK-305,Cancelled,Cancelled,1020,,second listing of a retimed flight (merged),PK
+15168,Lahore,2025-04-11,Karachi,9P-847,Cancelled,Cancelled,1080,,second listing of a retimed flight (merged),9P
+15301,Lahore,2025-04-14,Karachi,9P-847,Cancelled,Cancelled,1080,,second listing of a retimed flight (merged),9P
+15410,Lahore,2025-04-16,Sharjah,9P-502,Cancelled,Cancelled,1275,,second listing of a retimed flight (merged),9P
+15441,Lahore,2025-04-17,Karachi,9P-847,Cancelled,Cancelled,1110,,second listing of a retimed flight (merged),9P
+15915,Lahore,2025-04-27,Medina,PK-747,Cancelled,Cancelled,1185,,second listing of a retimed flight (merged),PK
+16036,Lahore,2025-04-30,Karachi,9P-841,Cancelled,Cancelled,430,,second listing of a retimed flight (merged),9P
+16059,Lahore,2025-04-30,Sharjah,9P-502,Cancelled,Cancelled,1240,,second listing of a retimed flight (merged),9P
+16078,Lahore,2025-05-01,Dubai,PK-203,Cancelled,Cancelled,685,,second listing of a retimed flight (merged),PK
+16148,Lahore,2025-05-02,Sharjah,9P-502,Cancelled,Cancelled,285,,second listing of a retimed flight (merged),9P
+16276,Lahore,2025-05-05,Tashkent,PK-9551,Cancelled,Cancelled,0,,second listing of a retimed flight (merged),PK
+16475,Lahore,2025-05-10,Karachi,9P-841,Departed,Departed,755,765.0,second listing of a retimed flight (merged),9P
+16477,Lahore,2025-05-10,Karachi,9P-843,Cancelled,Cancelled,1210,,second listing of a retimed flight (merged),9P
+16492,Lahore,2025-05-10,Sharjah,9P-500,Cancelled,Cancelled,965,,second listing of a retimed flight (merged),9P
+17031,Lahore,2025-05-22,Karachi,9P-840,Cancelled,Cancelled,685,,second listing of a retimed flight (merged),9P
+17079,Lahore,2025-05-23,Karachi,PA-402,Cancelled,Cancelled,895,,second listing of a retimed flight (merged),PA
+17106,Lahore,2025-05-24,Dammam,PK-248,Cancelled,Cancelled,525,,second listing of a retimed flight (merged),PK
+19147,Peshawar,2024-04-25,Karachi,PK-331,Cancelled,Cancelled,790,,second listing of a retimed flight (merged),PK
+22562,Peshawar,2025-03-16,Abu Dhabi,PK-217,Departed,Departed,730,730.0,second listing of a retimed flight (merged),PK
+22571,Peshawar,2025-03-17,Abu Dhabi,PK-217,Departed,Departed,730,730.0,second listing of a retimed flight (merged),PK
+22754,Peshawar,2025-04-06,Dubai,PK-283,Cancelled,Cancelled,470,,second listing of a retimed flight (merged),PK
+23052,Peshawar,2025-05-07,Jeddah,PK-759,Cancelled,Cancelled,1180,,second listing of a retimed flight (merged),PK
+23220,Peshawar,2025-05-22,Karachi,PK-350,Cancelled,Cancelled,1135,,second listing of a retimed flight (merged),PK
+25350,Islamabad,2024-05-02,Doha,QR-633,Cancelled,Cancelled,215,,second listing of a retimed flight (merged),QR
+25913,Islamabad,2024-05-13,Kuala Lumpur,PK-894,Cancelled,Cancelled,140,,second listing of a retimed flight (merged),PK
+26624,Islamabad,2024-05-27,Skardu,PK-451,Cancelled,Cancelled,570,,second listing of a retimed flight (merged),PK
+27075,Islamabad,2024-06-06,Karachi,9P-675,Cancelled,Cancelled,1255,,second listing of a retimed flight (merged),9P
+27111,Islamabad,2024-06-06,Karachi,PK-301,Departed,Departed,750,750.0,second listing of a retimed flight (merged),PK
+27115,Islamabad,2024-06-06,Karachi,PK-369,Departed,Departed,1020,1020.0,second listing of a retimed flight (merged),PK
+27317,Islamabad,2024-06-10,Dubai,PK-233,Departed,Departed,255,255.0,second listing of a retimed flight (merged),PK
+27476,Islamabad,2024-06-13,Abu Dhabi,PK-261,Cancelled,Cancelled,1380,,second listing of a retimed flight (merged),PK
+28498,Islamabad,2024-07-03,Dammam,PF-746,Cancelled,Cancelled,1225,,second listing of a retimed flight (merged),PF
+28553,Islamabad,2024-07-04,Jeddah,PF-718,Cancelled,Cancelled,370,,second listing of a retimed flight (merged),PF
+28571,Islamabad,2024-07-04,Jeddah,SV-727,Cancelled,Cancelled,180,,second listing of a retimed flight (merged),SV
+30026,Islamabad,2024-08-01,Karachi,PF-126,Cancelled,Cancelled,1320,,second listing of a retimed flight (merged),PF
+31617,Islamabad,2024-08-30,Jeddah,SV-723,Cancelled,Cancelled,655,,second listing of a retimed flight (merged),SV
+33421,Islamabad,2024-10-04,Karachi,PF-126,Cancelled,Cancelled,1320,,second listing of a retimed flight (merged),PF
+38729,Islamabad,2025-01-18,Jeddah,SV-727,Cancelled,Cancelled,120,,second listing of a retimed flight (merged),SV
+39700,Islamabad,2025-02-05,Quetta,PK-325,Cancelled,Cancelled,900,,second listing of a retimed flight (merged),PK
+39703,Islamabad,2025-02-05,Skardu,PK-451,Cancelled,Cancelled,600,,second listing of a retimed flight (merged),PK
+41690,Islamabad,2025-03-18,Dubai,EK-613,Cancelled,Cancelled,540,,second listing of a retimed flight (merged),EK
+41718,Islamabad,2025-03-18,Doha,QR-615,Cancelled,Cancelled,535,,second listing of a retimed flight (merged),QR
+41721,Islamabad,2025-03-18,Jeddah,SV-721,Cancelled,Cancelled,655,,second listing of a retimed flight (merged),SV
+41744,Islamabad,2025-03-19,Karachi,PA-201,Cancelled,Cancelled,945,,second listing of a retimed flight (merged),PA
+41767,Islamabad,2025-03-19,Doha,QR-615,Cancelled,Cancelled,535,,second listing of a retimed flight (merged),QR
+41928,Islamabad,2025-03-23,Karachi,PA-201,Cancelled,Cancelled,615,,second listing of a retimed flight (merged),PA
+41943,Islamabad,2025-03-23,Karachi,PK-301,Cancelled,Cancelled,600,,second listing of a retimed flight (merged),PK
+41962,Islamabad,2025-03-24,Karachi,9P-675,Cancelled,Cancelled,90,,second listing of a retimed flight (merged),9P
+41994,Islamabad,2025-03-24,Quetta,PK-325,Cancelled,Cancelled,870,,second listing of a retimed flight (merged),PK
+42067,Islamabad,2025-03-27,Karachi,9P-675,Departed,Departed,1410,1410.0,second listing of a retimed flight (merged),9P
+42118,Islamabad,2025-03-28,Karachi,9P-675,Departed,Departed,1410,1410.0,second listing of a retimed flight (merged),9P
+42399,Islamabad,2025-04-02,Jeddah,PK-741,Departed,Departed,510,527.0,second listing of a retimed flight (merged),PK
+42466,Islamabad,2025-04-04,Sharjah,9P-740,Cancelled,Cancelled,825,,second listing of a retimed flight (merged),9P
+42549,Islamabad,2025-04-05,Jeddah,PF-718,Cancelled,Cancelled,335,,second listing of a retimed flight (merged),PF
+42613,Islamabad,2025-04-06,Karachi,PK-369,Cancelled,Cancelled,770,,second listing of a retimed flight (merged),PK
+42769,Islamabad,2025-04-09,Quetta,PK-325,Cancelled,Cancelled,810,,second listing of a retimed flight (merged),PK
+43157,Islamabad,2025-04-17,Karachi,9P-675,Cancelled,Cancelled,1250,,second listing of a retimed flight (merged),9P
+43359,Islamabad,2025-04-20,Karachi,PK-6681,Cancelled,Cancelled,150,,second listing of a retimed flight (merged),PK
+43495,Islamabad,2025-04-23,Najaf,IA-434,Cancelled,Cancelled,300,,second listing of a retimed flight (merged),IA
+44350,Islamabad,2025-05-10,Karachi,9P-673,Departed,Departed,1225,1225.0,second listing of a retimed flight (merged),9P
+44352,Islamabad,2025-05-10,Sharjah,9P-740,Cancelled,Cancelled,950,,second listing of a retimed flight (merged),9P
+44402,Islamabad,2025-05-11,Karachi,9P-675,Cancelled,Cancelled,1250,,second listing of a retimed flight (merged),9P
+45082,Islamabad,2025-05-23,Quetta,PK-326,Cancelled,Cancelled,1005,,second listing of a retimed flight (merged),PK
+45105,Islamabad,2025-05-24,Sharjah,9P-741,Cancelled,Cancelled,375,,second listing of a retimed flight (merged),9P
+46749,Islamabad,2025-06-21,Karachi,9P-671,Cancelled,Cancelled,1220,,second listing of a retimed flight (merged),9P
+48518,Multan,2024-07-03,Jeddah,PF-722,Cancelled,Cancelled,840,,second listing of a retimed flight (merged),PF
+50374,Multan,2024-11-12,Sharjah,G9-559,Cancelled,Cancelled,630,,second listing of a retimed flight (merged),G9
+50619,Multan,2024-12-01,Al Qassim,PK-169,Cancelled,Cancelled,1271,,second listing of a retimed flight (merged),PK
+50622,Multan,2024-12-01,Sharjah,PK-293,Cancelled,Cancelled,1280,,second listing of a retimed flight (merged),PK
+50624,Multan,2024-12-01,Karachi,PK-331,Cancelled,Cancelled,665,,second listing of a retimed flight (merged),PK
+50954,Multan,2024-12-31,Sharjah,G9-559,Cancelled,Cancelled,630,,second listing of a retimed flight (merged),G9
+51250,Multan,2025-01-26,Karachi,PK-331,Cancelled,Cancelled,1110,,second listing of a retimed flight (merged),PK
+52000,Multan,2025-03-31,Medina,PK-715,Cancelled,Cancelled,605,,second listing of a retimed flight (merged),PK
+52042,Multan,2025-04-04,Jeddah,PF-722,Cancelled,Cancelled,830,,second listing of a retimed flight (merged),PF
+55793,Karachi,2024-05-09,Lahore,PK-304,Cancelled,Cancelled,960,,second listing of a retimed flight (merged),PK
+55851,Karachi,2024-05-10,Quetta,PK-310,Cancelled,Cancelled,660,,second listing of a retimed flight (merged),PK
+57553,Karachi,2024-06-04,Islamabad,9P-674,Departed,Departed,1410,1410.0,second listing of a retimed flight (merged),9P
+57556,Karachi,2024-06-04,Lahore,9P-842,Cancelled,Cancelled,1060,,second listing of a retimed flight (merged),9P
+57558,Karachi,2024-06-04,Lahore,9P-846,Departed,Departed,1355,1355.0,second listing of a retimed flight (merged),9P
+57560,Karachi,2024-06-04,Quetta,9P-851,Departed,Departed,765,765.0,second listing of a retimed flight (merged),9P
+59607,Karachi,2024-07-02,Beijing,CA-946,Cancelled,Cancelled,1375,,second listing of a retimed flight (merged),CA
+59615,Karachi,2024-07-02,Islamabad,ER-504,Cancelled,Cancelled,990,,second listing of a retimed flight (merged),ER
+59644,Karachi,2024-07-02,Jeddah,PA-170,Cancelled,Cancelled,120,,second listing of a retimed flight (merged),PA
+59647,Karachi,2024-07-02,Islamabad,PA-200,Cancelled,Cancelled,810,,second listing of a retimed flight (merged),PA
+59650,Karachi,2024-07-02,Lahore,PA-402,Cancelled,Cancelled,780,,second listing of a retimed flight (merged),PA
+59661,Karachi,2024-07-02,Jeddah,PF-714,Cancelled,Cancelled,115,,second listing of a retimed flight (merged),PF
+59670,Karachi,2024-07-02,Quetta,PK-310,Cancelled,Cancelled,660,,second listing of a retimed flight (merged),PK
+59675,Karachi,2024-07-02,Islamabad,PK-370,Cancelled,Cancelled,1170,,second listing of a retimed flight (merged),PK
+59679,Karachi,2024-07-02,Sukkur,PK-536,Cancelled,Cancelled,1080,,second listing of a retimed flight (merged),PK
+59684,Karachi,2024-07-02,Jeddah,PK-761,Cancelled,Cancelled,1420,,second listing of a retimed flight (merged),PK
+59774,Karachi,2024-07-04,Lahore,ER-522,Departed,Departed,780,780.0,second listing of a retimed flight (merged),ER
+61865,Karachi,2024-08-01,Islamabad,PF-125,Cancelled,Cancelled,1140,,second listing of a retimed flight (merged),PF
+68096,Karachi,2024-11-01,Islamabad,9P-670,Cancelled,Cancelled,480,,second listing of a retimed flight (merged),9P
+68098,Karachi,2024-11-01,Islamabad,9P-672,Cancelled,Cancelled,1050,,second listing of a retimed flight (merged),9P
+68101,Karachi,2024-11-01,Lahore,9P-840,Cancelled,Cancelled,615,,second listing of a retimed flight (merged),9P
+68102,Karachi,2024-11-01,Lahore,9P-842,Cancelled,Cancelled,875,,second listing of a retimed flight (merged),9P
+68105,Karachi,2024-11-01,Lahore,9P-846,Cancelled,Cancelled,1260,,second listing of a retimed flight (merged),9P
+68107,Karachi,2024-11-01,Quetta,9P-851,Cancelled,Cancelled,700,,second listing of a retimed flight (merged),9P
+68109,Karachi,2024-11-01,Peshawar,9P-865,Cancelled,Cancelled,765,,second listing of a retimed flight (merged),9P
+68121,Karachi,2024-11-01,Islamabad,ER-504,Cancelled,Cancelled,1170,,second listing of a retimed flight (merged),ER
+68124,Karachi,2024-11-01,Lahore,ER-524,Cancelled,Cancelled,890,,second listing of a retimed flight (merged),ER
+68157,Karachi,2024-11-01,Islamabad,PA-200,Cancelled,Cancelled,795,,second listing of a retimed flight (merged),PA
+68162,Karachi,2024-11-01,Lahore,PA-402,Cancelled,Cancelled,750,,second listing of a retimed flight (merged),PA
+68164,Karachi,2024-11-01,Lahore,PA-406,Cancelled,Cancelled,1230,,second listing of a retimed flight (merged),PA
+68168,Karachi,2024-11-01,Islamabad,PF-123,Cancelled,Cancelled,790,,second listing of a retimed flight (merged),PF
+68170,Karachi,2024-11-01,Islamabad,PF-125,Cancelled,Cancelled,1140,,second listing of a retimed flight (merged),PF
+68171,Karachi,2024-11-01,Lahore,PF-141,Cancelled,Cancelled,498,,second listing of a retimed flight (merged),PF
+68178,Karachi,2024-11-01,Lahore,PK-302,Cancelled,Cancelled,528,,second listing of a retimed flight (merged),PK
+68182,Karachi,2024-11-01,Islamabad,PK-308,Cancelled,Cancelled,945,,second listing of a retimed flight (merged),PK
+68189,Karachi,2024-11-01,Islamabad,PK-370,Cancelled,Cancelled,1218,,second listing of a retimed flight (merged),PK
+68321,Karachi,2024-11-03,Lahore,PK-304,Cancelled,Cancelled,1080,,second listing of a retimed flight (merged),PK
+69173,Karachi,2024-11-16,Islamabad,PK-300,Cancelled,Cancelled,660,,second listing of a retimed flight (merged),PK
+71242,Karachi,2024-12-21,Najaf,IA-432,Cancelled,Cancelled,300,,second listing of a retimed flight (merged),IA
+72102,Karachi,2025-01-03,Lahore,9P-842,Cancelled,Cancelled,1090,,second listing of a retimed flight (merged),9P
+72104,Karachi,2025-01-03,Lahore,9P-846,Cancelled,Cancelled,1405,,second listing of a retimed flight (merged),9P
+73110,Karachi,2025-01-17,Turbat,PK-503,Cancelled,Cancelled,420,,second listing of a retimed flight (merged),PK
+73295,Karachi,2025-01-20,Gwadar,PK-503,Cancelled,Cancelled,555,,second listing of a retimed flight (merged),PK
+73336,Karachi,2025-01-21,Muscat,OV-516,Cancelled,Cancelled,615,,second listing of a retimed flight (merged),OV
+74081,Karachi,2025-02-01,Lahore,PK-306,Departed,Departed,1275,1275.0,second listing of a retimed flight (merged),PK
+74351,Karachi,2025-02-05,Islamabad,PA-208,Cancelled,Cancelled,1200,,second listing of a retimed flight (merged),PA
+74366,Karachi,2025-02-05,Sui,PK-155,Cancelled,Cancelled,780,,second listing of a retimed flight (merged),PK
+74368,Karachi,2025-02-05,Lahore,PK-302,Cancelled,Cancelled,480,,second listing of a retimed flight (merged),PK
+75090,Karachi,2025-02-15,Jeddah,SV-701,Cancelled,Cancelled,610,,second listing of a retimed flight (merged),SV
+76867,Karachi,2025-03-17,Lahore,9P-846,Cancelled,Cancelled,1235,,second listing of a retimed flight (merged),9P
+76997,Karachi,2025-03-19,Islamabad,PK-300,Cancelled,Cancelled,420,,second listing of a retimed flight (merged),PK
+77000,Karachi,2025-03-19,Lahore,PK-304,Cancelled,Cancelled,840,,second listing of a retimed flight (merged),PK
+77100,Karachi,2025-03-21,Multan,PK-330,Cancelled,Cancelled,1215,,second listing of a retimed flight (merged),PK
+77103,Karachi,2025-03-21,Faisalabad,PK-340,Departed,Departed,840,840.0,second listing of a retimed flight (merged),PK
+77201,Karachi,2025-03-23,Islamabad,PK-300,Cancelled,Cancelled,420,,second listing of a retimed flight (merged),PK
+77327,Karachi,2025-03-26,Jeddah,SV-705,Cancelled,Cancelled,175,,second listing of a retimed flight (merged),SV
+77336,Karachi,2025-03-27,Islamabad,9P-674,Cancelled,Cancelled,1255,,second listing of a retimed flight (merged),9P
+77382,Karachi,2025-03-27,Turbat,PK-501,Cancelled,Cancelled,420,,second listing of a retimed flight (merged),PK
+77399,Karachi,2025-03-28,Islamabad,9P-674,Cancelled,Cancelled,1255,,second listing of a retimed flight (merged),9P
+77445,Karachi,2025-03-28,Turbat,PK-501,Cancelled,Cancelled,420,,second listing of a retimed flight (merged),PK
+77615,Karachi,2025-03-31,Faisalabad,PK-340,Cancelled,Cancelled,690,,second listing of a retimed flight (merged),PK
+77805,Karachi,2025-04-04,Lahore,9P-840,Cancelled,Cancelled,605,,second listing of a retimed flight (merged),9P
+77867,Karachi,2025-04-05,Lahore,9P-840,Cancelled,Cancelled,660,,second listing of a retimed flight (merged),9P
+77904,Karachi,2025-04-05,Jeddah,PF-714,Cancelled,Cancelled,85,,second listing of a retimed flight (merged),PF
+78204,Karachi,2025-04-10,Lahore,PK-304,Cancelled,Cancelled,870,,second listing of a retimed flight (merged),PK
+78231,Karachi,2025-04-11,Quetta,9P-851,Cancelled,Cancelled,750,,second listing of a retimed flight (merged),9P
+78460,Karachi,2025-04-15,Lahore,9P-842,Cancelled,Cancelled,915,,second listing of a retimed flight (merged),9P
+79414,Karachi,2025-05-01,Dubai,PK-213,Cancelled,Cancelled,995,,second listing of a retimed flight (merged),PK
+79914,Karachi,2025-05-10,Islamabad,9P-672,Cancelled,Cancelled,1065,,second listing of a retimed flight (merged),9P
+79917,Karachi,2025-05-10,Lahore,9P-840,Cancelled,Cancelled,650,,second listing of a retimed flight (merged),9P
+79919,Karachi,2025-05-10,Lahore,9P-842,Cancelled,Cancelled,1065,,second listing of a retimed flight (merged),9P
+80801,Karachi,2025-05-22,Quetta,PK-311,Cancelled,Cancelled,1005,,second listing of a retimed flight (merged),PK
+80802,Karachi,2025-05-22,Peshawar,PK-351,Cancelled,Cancelled,1100,,second listing of a retimed flight (merged),PK
+80818,Karachi,2025-05-23,Islamabad,9P-675,Cancelled,Cancelled,1365,,second listing of a retimed flight (merged),9P
+80847,Karachi,2025-05-23,Lahore,PA-401,Cancelled,Cancelled,715,,second listing of a retimed flight (merged),PA
+80849,Karachi,2025-05-23,Lahore,PA-405,Cancelled,Cancelled,1165,,second listing of a retimed flight (merged),PA
+81882,Karachi,2025-06-07,Muscat,OV-512,Cancelled,Cancelled,345,,second listing of a retimed flight (merged),OV
+82823,Karachi,2025-06-21,Islamabad,9P-670,Cancelled,Cancelled,1065,,second listing of a retimed flight (merged),9P

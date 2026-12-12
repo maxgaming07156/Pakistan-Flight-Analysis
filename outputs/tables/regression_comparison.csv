@@ -1,0 +1,4 @@
+,mae_min,median_abs_error_min,share_within_15_min
+Random Forest regressor,42.48792398286899,21.200580500850837,0.34993309674792017
+Baseline: overall median,36.938856245273136,12.0,0.6122520216417476
+Baseline: flight's historical median,36.70769096515213,11.0,0.6141136773517948
