@@ -172,11 +172,23 @@ def page_overview(df):
                "the median is the 'typical' flight.")
 
     left, right = st.columns(2)
-    hist = dep.assign(delay_shown=dep["dep_delay_min"].clip(-60, 300))
-    chart = alt.Chart(hist).mark_bar(color=BLUE).encode(
-        x=alt.X("delay_shown:Q", bin=alt.Bin(step=10), title="Departure delay (minutes, capped at −60 / +300)"),
-        y=alt.Y("count():Q", title="Number of flights"),
-        tooltip=[alt.Tooltip("count():Q", title="Flights", format=",")],
+    clipped = dep["dep_delay_min"].clip(-60, 300).dropna()
+    edges = list(range(-60, 310, 10))
+    counts = pd.cut(clipped, bins=edges, right=True, include_lowest=True).value_counts().sort_index()
+    hist_df = pd.DataFrame({
+        "bin_start": edges[:-1],
+        "bin_end": edges[1:],
+        "Flights": [int(c) for c in counts.values],
+    })
+    chart = alt.Chart(hist_df).mark_bar(color=BLUE).encode(
+        x=alt.X("bin_start:Q", bin=alt.Bin(binned=True, step=10), title="Departure delay (minutes, capped at −60 / +300)"),
+        x2="bin_end:Q",
+        y=alt.Y("Flights:Q", title="Number of flights"),
+        tooltip=[
+            alt.Tooltip("bin_start:Q", title="From (min)"),
+            alt.Tooltip("bin_end:Q", title="To (min)"),
+            alt.Tooltip("Flights:Q", title="Flights", format=","),
+        ],
     ).properties(title="Distribution of departure delays", height=320)
     left.altair_chart(chart, width="stretch")
 
@@ -218,10 +230,35 @@ def page_airports(df):
     st.altair_chart(line_chart(monthly, "year_month", "rate", "Monthly delay rate by airport",
                                "Delayed 15+ min (%)", color_field="origin"), width="stretch")
     dep = df[df["outcome"] == "Departed"]
-    box = alt.Chart(dep.assign(d=dep["dep_delay_min"].clip(-60, 240))).mark_boxplot(extent=1.5, outliers=False).encode(
-        x=alt.X("origin:N", title="Origin airport"), y=alt.Y("d:Q", title="Departure delay (minutes)"),
-        color=alt.Color("origin:N", scale=alt.Scale(domain=list(AIRPORT_COLORS), range=list(AIRPORT_COLORS.values())),
-                        legend=None)).properties(title="Delay spread by airport (outliers hidden)", height=320)
+    box_rows = []
+    for airport, grp in dep.groupby("origin"):
+        s = grp["dep_delay_min"].clip(-60, 240).dropna()
+        if s.empty:
+            continue
+        q1, med, q3 = s.quantile([0.25, 0.5, 0.75])
+        iqr = q3 - q1
+        lower = float(s[s >= q1 - 1.5 * iqr].min())
+        upper = float(s[s <= q3 + 1.5 * iqr].max())
+        box_rows.append({"origin": airport, "lower": lower, "q1": float(q1), "median": float(med), "q3": float(q3), "upper": upper})
+    box_df = pd.DataFrame(box_rows)
+    color_enc = alt.Color("origin:N", scale=alt.Scale(domain=list(AIRPORT_COLORS), range=list(AIRPORT_COLORS.values())), legend=None)
+    base_box = alt.Chart(box_df).encode(x=alt.X("origin:N", title="Origin airport"))
+    whiskers = base_box.mark_rule(color="#555").encode(
+        y=alt.Y("lower:Q", title="Departure delay (minutes)"), y2="upper:Q",
+    )
+    boxes = base_box.mark_bar(size=36, cornerRadius=2).encode(
+        y="q1:Q", y2="q3:Q", color=color_enc,
+        tooltip=[
+            alt.Tooltip("origin:N", title="Airport"),
+            alt.Tooltip("lower:Q", title="Min (whisker)", format=".0f"),
+            alt.Tooltip("q1:Q", title="25th pct", format=".0f"),
+            alt.Tooltip("median:Q", title="Median", format=".0f"),
+            alt.Tooltip("q3:Q", title="75th pct", format=".0f"),
+            alt.Tooltip("upper:Q", title="Max (whisker)", format=".0f"),
+        ],
+    )
+    medians = base_box.mark_tick(color="white", size=36, thickness=2).encode(y="median:Q")
+    box = (whiskers + boxes + medians).properties(title="Delay spread by airport (outliers hidden)", height=320)
     st.altair_chart(box, width="stretch")
 
 
